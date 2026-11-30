@@ -1,0 +1,223 @@
+{
+  "stocks": {
+    "label": "Ledger",
+    "code": 378,
+    "file": "stocks.apk",
+    "sha256": "644ff33d9569308494067e8fd01ef56be2ffd9cc313c65963da35b9370442af9",
+    "size": 9015203,
+    "commit": "73ca5f5",
+    "built": "2026-11-30T04:36:02.881Z",
+    "src": "1d784bfc36175e66b34337c3a31718ccd11377ad01ccbe214c9e2c465d86a285"
+  },
+  "papa": {
+    "label": "Papa's book",
+    "code": 196,
+    "file": "papa.apk",
+    "sha256": "8a3cf5580bc20c35a1bc04fba50bd06bcffb57730311466391639f200f03147b",
+    "size": 564597,
+    "commit": "bcdf66d",
+    "built": "2026-11-27T10:34:00.331Z",
+    "src": "df970ced0281438700ad84a5679203490261cbec110b372137fccaf16dd4062a"
+  },
+  "groceries": {
+    "label": "Credit Card",
+    "code": 2,
+    "file": "groceries.apk",
+    "sha256": "ac923846135b2381909a9d399c4435354aa8d6786ea6935e96ef3a67827c10e3",
+    "size": 81716,
+    "commit": "afbe1fe",
+    "built": "2026-09-29T10:05:53.081Z"
+  },
+  "card-tracker": {
+    "label": "Credit Card",
+    "code": 109,
+    "file": "card-tracker.apk",
+    "sha256": "87bc500c79f0bb1a2a5896ec4bc9d2de8cda1209c5b32d96c6d9992fe43620ba",
+    "size": 253434,
+    "commit": "5d813a8",
+    "built": "2026-11-27T08:07:36.584Z",
+    "src": "f5d11456cf7d63b98fadde2e67f9d161e1c83ba811a4e15c8166f98ae9fa6d88"
+  },
+  "musu": {
+    "label": "Work Tracker",
+    "code": 74,
+    "file": "musu.apk",
+    "sha256": "ff727142855bb2811b1dbccbb76e18570ee071a4ffac2a1bd12bf17f03fa222d",
+    "size": 203101,
+    "commit": "1001174",
+    "built": "2026-11-27T06:03:27.056Z",
+    "src": "ab42f5d681648858e390457ea5279faaabbe7bef96740f9cc0b1e223bebdc61a"
+  },
+  "collection": {
+    "label": "Papa's Collection",
+    "code": 148,
+    "file": "collection.apk",
+    "sha256": "72ab5e0c238a7b9205a74eca0c396b5f92902445a2dd8e8e0ded68990cb47e89",
+    "size": 277972,
+    "commit": "5d813a8",
+    "built": "2026-11-27T08:11:42.929Z",
+    "src": "1885bf4cf37dbad24691c17802c152b18e073d2c63c33dc006b5826cdbe9d2d9"
+  },
+  "hub": {
+    "label": "Hub",
+    "code": 60,
+    "file": "hub.apk",
+    "sha256": "be976582bcc767502ada76825fc34fe1ad08973f0c4adf7f2bc94578138d0cc3",
+    "size": 129316,
+    "commit": "1001174",
+    "built": "2026-11-27T05:59:37.955Z",
+    "src": "37c959d18e5a0c2fbf0fffe815a305d7fa41b516d9007bde6b7ee1cb1e84f7dc"
+  },
+  "adblock": {
+    "label": "Ad Block",
+    "code": 73,
+    "file": "adblock.apk",
+    "sha256": "c616cbd96a9a142fee19f62b9d54094fc13a20d7e767691bb84df1ae44b0022d",
+    "size": 225880,
+    "commit": "1001174",
+    "built": "2026-11-27T05:43:54.622Z",
+    "src": "a4ca5b9ee8e5c6551d6e774022f10c508433ff827889cfda68aef2e199c78aec"
+  },
+  "packing": {
+    "label": "Vacation",
+    "code": 145,
+    "file": "packing.apk",
+    "sha256": "def5fe53b94dc0866464bd502e9bbf11624448365ef1021ba8947cafd5e6684e",
+    "size": 995696,
+    "commit": "7701ed4",
+    "built": "2026-11-29T10:44:45.038Z",
+    "src": "61fcac3dc20af19b9b8b9187d8b0cedee1a5bcc67c17fe8572f93cdf13516134"
+  },
+  "control": {
+    "label": "Control",
+    "code": 73,
+    "file": "control.apk",
+    "sha256": "ccba334b01570f81794269f0d94dae504c7a1aeafdca2f2d316f60436292caf1",
+    "size": 188958,
+    "commit": "e575204",
+    "built": "2026-11-29T12:07:49.072Z",
+    "src": "fb59a8572252f5b7ca9d5339e540d56c94fc31bf43fe8b9d94d2ddde44c5a56e"
+  },
+  "deal": {
+    "label": "Better Deal",
+    "code": 64,
+    "file": "deal.apk",
+    "sha256": "5bb14b5ef2f2a705b7461fad17717b2aa9593acc69ec6f2359e8faaee826c947",
+    "size": 15002587,
+    "commit": "70aa867",
+    "built": "2026-11-29T17:09:34.019Z",
+    "src": "5ecfb10361e0252e77c70e9cc6327a0d6d136579dd63af455e7136ee62f16f70"
+  },
+  "birthdays": {
+    "label": "Birthdays",
+    "code": 30,
+    "file": "birthdays.apk",
+    "sha256": "ffcda068c95b896c1be198dfd73f3d6e39e139213aac634e9800def683788a31",
+    "size": 256906,
+    "commit": "51a2492",
+    "built": "2026-11-29T14:06:00.527Z",
+    "src": "0a6035f19fae764550feb6e85b54e3a4c1284a1451bf54ef4b6530857feda563"
+  },
+  "planner": {
+    "label": "Planner",
+    "code": 124,
+    "file": "planner.apk",
+    "sha256": "d090415c83e26b730ebe8689c5e17272207aeebd1ab0f51f55795b9982a09f9a",
+    "size": 518170,
+    "commit": "9d36bca",
+    "built": "2026-11-29T16:52:23.895Z",
+    "src": "cdeab5e5c16aff1f88a656d0bb75e70d297a3cd9753b45052e30f1c4baecbf80"
+  },
+  "warranty": {
+    "label": "Warranty",
+    "code": 41,
+    "file": "warranty.apk",
+    "sha256": "5f22ef9fd00550da55fdc19bb87d75f5b7b17cdb80a1983e1e74cc45f2559882",
+    "size": 211437,
+    "commit": "1001174",
+    "built": "2026-11-27T06:48:39.476Z",
+    "src": "cd0a21e7f3b2d6561eedf701af0391f8fc2642dbe623a3390f7345e9ba2c59e5"
+  },
+  "mumma": {
+    "label": "Mumma",
+    "code": 32,
+    "file": "mumma.apk",
+    "sha256": "21143320e566cb2257b9a03d4025babf8097ebb63512242cc49e5b3f3db8c33f",
+    "size": 250641,
+    "commit": "1001174",
+    "built": "2026-11-27T06:01:52.611Z",
+    "src": "d4011bc73115fba560c9e1a125b8c48d11f3ab324f020fe69b3321603c4229db"
+  },
+  "weight": {
+    "label": "Weight",
+    "code": 53,
+    "file": "weight.apk",
+    "sha256": "0234ed69537bc336b002563e31221426fb83f3d7726aec1c048edf4c581d4229",
+    "size": 655092,
+    "commit": "1f8190a",
+    "built": "2026-11-30T04:02:31.776Z",
+    "src": "c7fa085cc8d7bef934c45713109a2179455d2bbd336f5e138ea34a98a49d74ac"
+  },
+  "friends": {
+    "label": "Friends Launcher",
+    "code": 43,
+    "file": "Friends-Launcher.exe",
+    "url": "https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe",
+    "icon": "friends.png",
+    "platform": "windows",
+    "sha256": "ecfaa0355d638d31d5fe9b12ea0926f3595b2efe6f1c7abca25f143cc145bc08",
+    "size": 79711846,
+    "commit": "718372c8",
+    "built": "2026-11-21T06:55:48.229Z"
+  },
+  "restaurants": {
+    "label": "Restaurants",
+    "code": 12,
+    "file": "restaurants.apk",
+    "sha256": "484719f1533f00239a50046c04cd95642f4359217e59feb55f13c785b78c2fc7",
+    "size": 410428,
+    "commit": "4c66be4",
+    "built": "2026-11-29T12:56:44.011Z",
+    "src": "6cf27a0cd27960b086b9e009662b1e63a83ce29582e5a090f900576c62e131f4"
+  },
+  "translate": {
+    "label": "Translate",
+    "code": 15,
+    "file": "translate.apk",
+    "sha256": "27d9ab5d963d627d43b9346c637a1f405599df4f63a10dfa9bebfa8df00bd691",
+    "size": 529876,
+    "commit": "2c0f205",
+    "built": "2026-11-28T08:02:04.890Z",
+    "src": "31fdc7fd36ad1dd9d11a338e400c03e5feb89aed9f0d9099757c6ccd6d37b737"
+  },
+  "reddit": {
+    "label": "Reddit Snoo",
+    "code": 48,
+    "file": "reddit.apk",
+    "sha256": "be3bc364a1533849818319302d173f3f529ec0f75ef3958f6f28d0c633139ddb",
+    "size": 346531,
+    "commit": "aae9342",
+    "built": "2026-11-29T12:04:54.617Z",
+    "src": "69e81ccfb7a396cfb46ae1afde0d315c61cff9c37b240d4b93d7d67a6ef6a3c6"
+  },
+  "morphe": {
+    "label": "Family Updater",
+    "code": 13,
+    "file": "morphe.apk",
+    "sha256": "5e131bfe3a2f1626c649b388364839d443c9e470d8a9c10bc8afd5ee08dc17d7",
+    "size": 200615,
+    "commit": "1d048e8",
+    "built": "2026-11-28T07:05:22.616Z",
+    "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
+  },
+  "clock": {
+    "label": "Clock",
+    "code": 15,
+    "file": "clock.apk",
+    "sha256": "eafe619366c1f50af8c5552e3a4c828ae127d76e7e467c1133d2d04ae6d24e56",
+    "size": 272251,
+    "commit": "1f5358b",
+    "built": "2026-11-30T04:22:32.034Z",
+    "src": "e886e9f765fa3d68de8f92a869a28080ea5c64aea1742ba62ad92f2710ac91b2"
+  }
+}

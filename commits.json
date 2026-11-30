@@ -1,0 +1,100 @@
+{
+ "total": 2675,
+ "week": 263,
+ "since": "2026-08-19",
+ "last": "2026-11-30",
+ "head": "73ca5f5",
+ "built": "2026-11-30T04:39:06.496Z",
+ "apps": [
+  {
+   "name": "Stocks",
+   "version": 432,
+   "share": 0.16149532710280373,
+   "last": "2026-11-30"
+  },
+  {
+   "name": "Worktracker",
+   "version": 357,
+   "share": 0.13345794392523364,
+   "last": "2026-11-29"
+  },
+  {
+   "name": "Games",
+   "version": 347,
+   "share": 0.1297196261682243,
+   "last": "2026-11-29"
+  },
+  {
+   "name": "Papa",
+   "version": 201,
+   "share": 0.07514018691588785,
+   "last": "2026-11-27"
+  },
+  {
+   "name": "Vacation",
+   "version": 172,
+   "share": 0.06429906542056074,
+   "last": "2026-11-29"
+  },
+  {
+   "name": "Papa's Collection",
+   "version": 138,
+   "share": 0.05158878504672897,
+   "last": "2026-11-27"
+  },
+  {
+   "name": "Planner",
+   "version": 135,
+   "share": 0.05046728971962617,
+   "last": "2026-11-29"
+  },
+  {
+   "name": "Control",
+   "version": 103,
+   "share": 0.03850467289719626,
+   "last": "2026-11-30"
+  },
+  {
+   "name": "Credit Card",
+   "version": 91,
+   "share": 0.034018691588785045,
+   "last": "2026-11-27"
+  },
+  {
+   "name": "Ad Block",
+   "version": 71,
+   "share": 0.026542056074766354,
+   "last": "2026-11-30"
+  },
+  {
+   "name": "Better Deal",
+   "version": 51,
+   "share": 0.019065420560747663,
+   "last": "2026-11-30"
+  },
+  {
+   "name": "Hub on the phone",
+   "version": 38,
+   "share": 0.014205607476635514,
+   "last": "2026-11-25"
+  },
+  {
+   "name": "Work Tracker phone",
+   "version": 31,
+   "share": 0.011588785046728972,
+   "last": "2026-11-19"
+  },
+  {
+   "name": "Mumma",
+   "version": 27,
+   "share": 0.010093457943925233,
+   "last": "2026-11-29"
+  },
+  {
+   "name": "Birthdays",
+   "version": 14,
+   "share": 0.005233644859813084,
+   "last": "2026-11-29"
+  }
+ ]
+}
