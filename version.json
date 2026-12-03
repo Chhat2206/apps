@@ -212,12 +212,12 @@
   },
   "clock": {
     "label": "Clock",
-    "code": 16,
+    "code": 17,
     "file": "clock.apk",
-    "sha256": "b3cb1dabe7a57bb9e01ffda7908ccdef29ac7d90d90b71504461662d8c708340",
-    "size": 286408,
-    "commit": "f8602b9",
-    "built": "2026-12-03T04:10:58.679Z",
-    "src": "68f0def0bdee7df6e245f7a6f6931203ec8a1cb6ba20bdad430b0f6a0735db0a"
+    "sha256": "b4e34153cf51e177a2ba28a5c690eebb7c7681565cdfc7fba01b8734e93295a7",
+    "size": 287680,
+    "commit": "c4bdbec",
+    "built": "2026-12-03T04:42:56.403Z",
+    "src": "0975a3e90f392b81d5f84d0f58ba823e27b025d84eb01352ea1c4be8d3dd185d"
   }
 }
