@@ -7,7 +7,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 73 | 2026-11-27 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 64 | 2026-11-29 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
-| [Clock](https://chhat2206.github.io/apps/clock.apk) | 15 | 2026-11-30 |
+| [Clock](https://chhat2206.github.io/apps/clock.apk) | 16 | 2026-12-03 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 73 | 2026-11-29 |
 | [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 112 | 2026-12-02 |
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
