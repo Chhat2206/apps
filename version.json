@@ -100,13 +100,13 @@
   },
   "deal": {
     "label": "Better Deal",
-    "code": 69,
+    "code": 70,
     "file": "deal.apk",
-    "sha256": "1e0f46109d4c3186afe8540cfa800f23f87772dc5f93523feab460739440c6ab",
-    "size": 15119706,
-    "commit": "a734d8c",
-    "built": "2026-12-03T13:39:17.400Z",
-    "src": "b7ea7a0d23ef32e4b144f24a71f8c0fa56076ce5a87f743877e9aa3ec080a1fe"
+    "sha256": "1f7e075cd5ec0776c16add1977cfc6b9d43394fcd8e36fb5cf1d58cca046d262",
+    "size": 15122022,
+    "commit": "d43ad5c",
+    "built": "2026-12-03T14:07:45.844Z",
+    "src": "1a71a7d9d764d2cd7ffa283faaf658994029ffd468d0bc566c9d45260dd60877"
   },
   "birthdays": {
     "label": "Birthdays",
