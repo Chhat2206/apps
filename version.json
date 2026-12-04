@@ -211,15 +211,13 @@
     "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
   },
   "clock": {
-    "label": "Moonlink Dev",
-    "code": 29,
+    "label": "Clock",
+    "code": 30,
     "file": "clock.apk",
-    "sha256": "6fe81e837ba192d33592baf444abc62c79de5e7fd109ed2b0665b20cac23bae4",
-    "size": 7853772,
-    "commit": "c11e0ed",
-    "built": "2026-12-04T07:29:35.580Z",
-    "icon": "moonlink.svg",
-    "store": true
+    "sha256": "fc6a12e777d3ae69937ab3c033baf8463f11331d4833c05970c0e31121f58ca3",
+    "size": 7855700,
+    "commit": "0bf1e12",
+    "built": "2026-12-04T07:47:52.603Z"
   },
   "labelcam": {
     "label": "LabelCam Dev",
