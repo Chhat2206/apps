@@ -212,12 +212,12 @@
   },
   "clock": {
     "label": "Moonlink Dev",
-    "code": 35,
+    "code": 36,
     "file": "clock.apk",
-    "sha256": "9dde047539d91105a20af61bcf9cf08b940fb75a24e7bd8be48be4700e0a78f5",
-    "size": 7861096,
-    "commit": "97e7c0c",
-    "built": "2026-12-04T13:37:56.787Z",
+    "sha256": "9b7e9ff3149d3c1eacb939b64e3f20f1dcb98c7acd7c6c801e4c303123660d54",
+    "size": 7866204,
+    "commit": "94a09b8",
+    "built": "2026-12-04T14:06:03.150Z",
     "icon": "moonlink.svg",
     "store": true
   },
