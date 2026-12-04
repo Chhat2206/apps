@@ -223,12 +223,12 @@
   },
   "labelcam": {
     "label": "LabelCam Dev",
-    "code": 2,
+    "code": 3,
     "file": "labelcam.apk",
-    "sha256": "bac54db9afccadb542cee4cdadad396f4d9936f3db4aae351605564de7374fc3",
-    "size": 20056462,
-    "commit": "34031dd",
-    "built": "2026-12-04T07:41:17.595Z",
+    "sha256": "9d0520287f2f2e4c4938d000aa539e9922437c717207be99491e71217662e3d9",
+    "size": 20056702,
+    "commit": "438a629",
+    "built": "2026-12-04T07:47:02.432Z",
     "icon": "labelcam.svg",
     "store": true
   }
