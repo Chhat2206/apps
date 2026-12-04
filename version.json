@@ -218,5 +218,14 @@
     "size": 7841152,
     "commit": "fc2e31a",
     "built": "2026-12-04T07:04:42.805Z"
+  },
+  "labelcam": {
+    "label": "LabelCam",
+    "code": 1,
+    "file": "labelcam.apk",
+    "sha256": "793be074a120f5b2fd85386c5ea3ea1d7e0759bb57c5fc8514e77403215512b5",
+    "size": 20056934,
+    "commit": "fc2e31a",
+    "built": "2026-12-04T07:27:39.171Z"
   }
 }
