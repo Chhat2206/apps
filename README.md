@@ -13,7 +13,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
 | [LabelCam Dev](https://chhat2206.github.io/apps/labelcam.apk) | 8 | 2026-12-04 |
-| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 401 | 2026-12-03 |
+| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 402 | 2026-12-04 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/clock.apk) | 35 | 2026-12-04 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 32 | 2026-11-27 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
