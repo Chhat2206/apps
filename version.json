@@ -212,23 +212,23 @@
   },
   "clock": {
     "label": "Moonlink Dev",
-    "code": 31,
+    "code": 32,
     "file": "clock.apk",
-    "sha256": "80a063e73b5a230bfbe73f935b40c7f66d4218fb73afe5ecec2703bd99a5aad5",
-    "size": 7857012,
-    "commit": "1727cea",
-    "built": "2026-12-04T09:07:47.307Z",
+    "sha256": "c08ce07bdf6d2476c6e16da6fa2aa32e844cb15581786aed60e0789178f105ab",
+    "size": 7858656,
+    "commit": "208d9fa",
+    "built": "2026-12-04T09:17:49.209Z",
     "icon": "moonlink.svg",
     "store": true
   },
   "labelcam": {
     "label": "LabelCam Dev",
-    "code": 5,
+    "code": 6,
     "file": "labelcam.apk",
-    "sha256": "6859f280d57d7b5ee15304e6d046b91756973236719fb0a095b49b864784d98f",
-    "size": 20057938,
-    "commit": "1727cea",
-    "built": "2026-12-04T09:07:47.075Z",
+    "sha256": "84b4001dc2b2cff236da59f566934afffc3c2a7ec62c5f6fa8e7cfec1e1dc994",
+    "size": 20059766,
+    "commit": "208d9fa",
+    "built": "2026-12-04T09:17:49.056Z",
     "icon": "labelcam.svg",
     "store": true
   }
