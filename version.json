@@ -212,12 +212,12 @@
   },
   "clock": {
     "label": "Clock",
-    "code": 28,
+    "code": 29,
     "file": "clock.apk",
-    "sha256": "8565b40b41c18f1fdec86256fdec3421ef985337c2a5e0252a02f81751a9a45d",
-    "size": 7841152,
-    "commit": "fc2e31a",
-    "built": "2026-12-04T07:04:42.805Z"
+    "sha256": "6fe81e837ba192d33592baf444abc62c79de5e7fd109ed2b0665b20cac23bae4",
+    "size": 7853772,
+    "commit": "c11e0ed",
+    "built": "2026-12-04T07:29:35.580Z"
   },
   "labelcam": {
     "label": "LabelCam",
