@@ -7,7 +7,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 73 | 2026-11-27 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 75 | 2026-12-03 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
-| [Cardkin Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 1 | 2026-12-05 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 73 | 2026-11-29 |
 | [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 112 | 2026-12-02 |
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
@@ -25,6 +24,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 12 | 2026-11-29 |
 | [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 1 | 2026-12-05 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 1 | 2026-12-05 |
+| [Swipeshare Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 2 | 2026-12-05 |
 | [Translate](https://chhat2206.github.io/apps/translate.apk) | 15 | 2026-11-28 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 145 | 2026-11-29 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 4 | 2026-12-05 |

@@ -271,13 +271,13 @@
     "store": true
   },
   "cards-dev": {
-    "label": "Cardkin Dev",
-    "code": 1,
+    "label": "Swipeshare Dev",
+    "code": 2,
     "file": "cards-dev.apk",
-    "sha256": "dfb9251c9479d819e0a27906e690caaab9bab7981e929bf7dbbb8ac3ef8fa45e",
-    "size": 7959323,
-    "commit": "9b3d5cb",
-    "built": "2026-12-05T10:18:12.827Z",
+    "sha256": "b848d19c4aecd76d5ec6632781b448aeefcf925d7900e56c0b86a2895da17cf6",
+    "size": 7992642,
+    "commit": "10913ab",
+    "built": "2026-12-05T12:42:46.052Z",
     "src": "store-apps",
     "icon": "cards-dev.svg",
     "store": true
