@@ -224,27 +224,23 @@
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
-    "code": 1,
+    "code": 2,
     "file": "moonlink-dev.apk",
-    "sha256": "6d0a59cad4c4265a9a0a121948aa45a65942147eef1b8ddf3d7e93e853da9bbc",
-    "size": 7984390,
-    "commit": "5bee39a",
-    "built": "2026-12-05T08:04:39.788Z",
-    "src": "store-apps",
-    "icon": "moonlink-dev.svg",
-    "store": true
+    "sha256": "da4fbd5bb292e33068522b9cd456dfcbf1565bc88cc80f7254e5a6772c23637b",
+    "size": 7990662,
+    "commit": "78d60f2",
+    "built": "2026-12-05T17:41:19.478Z",
+    "src": "store-apps"
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
-    "code": 1,
+    "code": 2,
     "file": "labelcam-dev.apk",
-    "sha256": "010c9dd720c4a83feb03bc30fd445c8e531b42a39f3495c308f9746b46ffc7a5",
-    "size": 20119846,
-    "commit": "5bee39a",
-    "built": "2026-12-05T08:05:58.358Z",
-    "src": "store-apps",
-    "icon": "labelcam-dev.svg",
-    "store": true
+    "sha256": "785f53f9000bc61d99f8dbb95447230497afb32f0c67d2315c54ec584227851b",
+    "size": 20124570,
+    "commit": "78d60f2",
+    "built": "2026-12-05T17:41:49.267Z",
+    "src": "store-apps"
   },
   "planner-dev": {
     "label": "Planner Dev",
@@ -272,26 +268,22 @@
   },
   "cards-dev": {
     "label": "Swipeshare Dev",
-    "code": 2,
+    "code": 3,
     "file": "cards-dev.apk",
-    "sha256": "b848d19c4aecd76d5ec6632781b448aeefcf925d7900e56c0b86a2895da17cf6",
-    "size": 7992642,
-    "commit": "10913ab",
-    "built": "2026-12-05T12:42:46.052Z",
-    "src": "store-apps",
-    "icon": "cards-dev.svg",
-    "store": true
+    "sha256": "cc0f4d076ba2342bf586a6f008c90345d9daa6a85bc45e5303dfa4a41753555a",
+    "size": 7992674,
+    "commit": "78d60f2",
+    "built": "2026-12-05T17:42:15.009Z",
+    "src": "store-apps"
   },
   "saythai-dev": {
     "label": "SayThai Dev",
-    "code": 1,
+    "code": 2,
     "file": "saythai-dev.apk",
-    "sha256": "b3031c6b65a32495c0aea8d43104a8d5fc4bd652213ad71fc40feb4e97d68d01",
-    "size": 72130605,
-    "commit": "eded041",
-    "built": "2026-12-05T10:54:32.297Z",
-    "src": "store-apps",
-    "icon": "saythai-dev.svg",
-    "store": true
+    "sha256": "305b31529a3349db25055fe37c93cb840f22b325bb23589b6afc75bb21cc7de7",
+    "size": 72130889,
+    "commit": "78d60f2",
+    "built": "2026-12-05T17:43:05.912Z",
+    "src": "store-apps"
   }
 }
