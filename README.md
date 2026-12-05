@@ -21,7 +21,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 12 | 2026-11-29 |
 | [Translate](https://chhat2206.github.io/apps/translate.apk) | 15 | 2026-11-28 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 145 | 2026-11-29 |
-| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 1 | 2026-12-05 |
+| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 2 | 2026-12-05 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 53 | 2026-11-30 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 75 | 2026-12-02 |

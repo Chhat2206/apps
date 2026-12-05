@@ -212,12 +212,12 @@
   },
   "vacation-dev": {
     "label": "Vacation Dev",
-    "code": 1,
+    "code": 2,
     "file": "vacation-dev.apk",
-    "sha256": "80fe4c07aee5791cc57358ebe441cebcca813ff9bbdd09d72ad8e28a4e10e1fe",
-    "size": 8555933,
-    "commit": "e1d802a",
-    "built": "2026-12-05T05:58:09.125Z",
+    "sha256": "151640df106a4cb4f134bf6a47d95dcb1eaa9bf251419e28408fd9042c0feec9",
+    "size": 8543507,
+    "commit": "f9ae078",
+    "built": "2026-12-05T06:25:40.501Z",
     "icon": "vacation-dev.svg",
     "store": true
   }
