@@ -211,16 +211,14 @@
     "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
   },
   "vacation-dev": {
-    "label": "Vacation Dev",
-    "code": 3,
+    "label": "Kilopack Dev",
+    "code": 4,
     "file": "vacation-dev.apk",
-    "sha256": "047f108b42264ad9eda293443ec5802df5d9190ce15414a3a5981458a336acc0",
-    "size": 8556845,
-    "commit": "5bee39a",
-    "built": "2026-12-05T08:10:20.821Z",
-    "src": "store-apps",
-    "icon": "vacation-dev.svg",
-    "store": true
+    "sha256": "28d40da07ea960465db5a94d1cde984be6b32eeccd08a559a062cbb81a969a7d",
+    "size": 8559849,
+    "commit": "b4eac72",
+    "built": "2026-12-05T09:27:56.429Z",
+    "src": "store-apps"
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
