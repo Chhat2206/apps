@@ -7,12 +7,12 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 73 | 2026-11-27 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 75 | 2026-12-03 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
+| [Cardkin Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 1 | 2026-12-05 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 73 | 2026-11-29 |
 | [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 112 | 2026-12-02 |
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
 | [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
-| [Kilopack Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 4 | 2026-12-05 |
 | [LabelCam Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 1 | 2026-12-05 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 403 | 2026-12-04 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 1 | 2026-12-05 |
@@ -26,6 +26,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 1 | 2026-12-05 |
 | [Translate](https://chhat2206.github.io/apps/translate.apk) | 15 | 2026-11-28 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 145 | 2026-11-29 |
+| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 4 | 2026-12-05 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 53 | 2026-11-30 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 75 | 2026-12-02 |

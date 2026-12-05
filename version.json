@@ -211,14 +211,16 @@
     "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
   },
   "vacation-dev": {
-    "label": "Kilopack Dev",
+    "label": "Vacation Dev",
     "code": 4,
     "file": "vacation-dev.apk",
     "sha256": "28d40da07ea960465db5a94d1cde984be6b32eeccd08a559a062cbb81a969a7d",
     "size": 8559849,
     "commit": "b4eac72",
     "built": "2026-12-05T09:27:56.429Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "vacation-dev.svg",
+    "store": true
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
@@ -266,6 +268,18 @@
     "built": "2026-12-05T08:09:34.144Z",
     "src": "store-apps",
     "icon": "stocks-dev.svg",
+    "store": true
+  },
+  "cards-dev": {
+    "label": "Cardkin Dev",
+    "code": 1,
+    "file": "cards-dev.apk",
+    "sha256": "dfb9251c9479d819e0a27906e690caaab9bab7981e929bf7dbbb8ac3ef8fa45e",
+    "size": 7959323,
+    "commit": "9b3d5cb",
+    "built": "2026-12-05T10:18:12.827Z",
+    "src": "store-apps",
+    "icon": "cards-dev.svg",
     "store": true
   }
 }
