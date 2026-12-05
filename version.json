@@ -281,5 +281,17 @@
     "src": "store-apps",
     "icon": "cards-dev.svg",
     "store": true
+  },
+  "saythai-dev": {
+    "label": "SayThai Dev",
+    "code": 1,
+    "file": "saythai-dev.apk",
+    "sha256": "b3031c6b65a32495c0aea8d43104a8d5fc4bd652213ad71fc40feb4e97d68d01",
+    "size": 72130605,
+    "commit": "eded041",
+    "built": "2026-12-05T10:54:32.297Z",
+    "src": "store-apps",
+    "icon": "saythai-dev.svg",
+    "store": true
   }
 }
