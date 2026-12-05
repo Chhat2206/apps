@@ -212,13 +212,62 @@
   },
   "vacation-dev": {
     "label": "Vacation Dev",
-    "code": 2,
+    "code": 3,
     "file": "vacation-dev.apk",
-    "sha256": "151640df106a4cb4f134bf6a47d95dcb1eaa9bf251419e28408fd9042c0feec9",
-    "size": 8543507,
-    "commit": "f9ae078",
-    "built": "2026-12-05T06:25:40.501Z",
+    "sha256": "047f108b42264ad9eda293443ec5802df5d9190ce15414a3a5981458a336acc0",
+    "size": 8556845,
+    "commit": "5bee39a",
+    "built": "2026-12-05T08:10:20.821Z",
+    "src": "store-apps",
     "icon": "vacation-dev.svg",
+    "store": true
+  },
+  "moonlink-dev": {
+    "label": "Moonlink Dev",
+    "code": 1,
+    "file": "moonlink-dev.apk",
+    "sha256": "6d0a59cad4c4265a9a0a121948aa45a65942147eef1b8ddf3d7e93e853da9bbc",
+    "size": 7984390,
+    "commit": "5bee39a",
+    "built": "2026-12-05T08:04:39.788Z",
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
+  },
+  "labelcam-dev": {
+    "label": "LabelCam Dev",
+    "code": 1,
+    "file": "labelcam-dev.apk",
+    "sha256": "010c9dd720c4a83feb03bc30fd445c8e531b42a39f3495c308f9746b46ffc7a5",
+    "size": 20119846,
+    "commit": "5bee39a",
+    "built": "2026-12-05T08:05:58.358Z",
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
+  },
+  "planner-dev": {
+    "label": "Planner Dev",
+    "code": 1,
+    "file": "planner-dev.apk",
+    "sha256": "2275fbd06f0c72bc5017278442a8ee24459f87d27d22d8d4b2820fdbcea2a159",
+    "size": 18412481,
+    "commit": "5bee39a",
+    "built": "2026-12-05T08:08:35.974Z",
+    "src": "store-apps",
+    "icon": "planner-dev.svg",
+    "store": true
+  },
+  "stocks-dev": {
+    "label": "Stocks Dev",
+    "code": 1,
+    "file": "stocks-dev.apk",
+    "sha256": "47467a24e2aeb11980aa70a691357fbdcc1d93af422dad36d4bf7cc7805b3bef",
+    "size": 8172338,
+    "commit": "5bee39a",
+    "built": "2026-12-05T08:09:34.144Z",
+    "src": "store-apps",
+    "icon": "stocks-dev.svg",
     "store": true
   }
 }

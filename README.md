@@ -12,16 +12,20 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
 | [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
+| [LabelCam Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 1 | 2026-12-05 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 403 | 2026-12-04 |
+| [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 1 | 2026-12-05 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 32 | 2026-11-27 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Planner](https://chhat2206.github.io/apps/planner.apk) | 125 | 2026-12-01 |
+| [Planner Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 1 | 2026-12-05 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 51 | 2026-12-02 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 12 | 2026-11-29 |
+| [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 1 | 2026-12-05 |
 | [Translate](https://chhat2206.github.io/apps/translate.apk) | 15 | 2026-11-28 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 145 | 2026-11-29 |
-| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 2 | 2026-12-05 |
+| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 3 | 2026-12-05 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 53 | 2026-11-30 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 75 | 2026-12-02 |
