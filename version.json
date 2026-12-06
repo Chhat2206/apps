@@ -192,13 +192,13 @@
   },
   "reddit": {
     "label": "Reddit Snoo",
-    "code": 53,
+    "code": 54,
     "file": "reddit.apk",
-    "sha256": "f164b7f380c335b6ccde6dfa4adbd756668d675f9d3140ae11bda903d6c38274",
-    "size": 353075,
-    "commit": "1d1e243",
-    "built": "2026-12-06T14:46:42.399Z",
-    "src": "3f4ba2f210934c3fd6bef61a2d550a34c398ca899a0888ce7025cb6da1ffb9f6"
+    "sha256": "7c8a3da3af85ffdef380c78b9bc65256d60f8377d8c4e3f74d903798fcbe0671",
+    "size": 353543,
+    "commit": "e065da8",
+    "built": "2026-12-06T18:01:58.412Z",
+    "src": "868d8b988619963deb26fa6423dc30239225e38bc6b60d8f9e79d1a44a38e5c3"
   },
   "morphe": {
     "label": "Family Updater",
@@ -242,7 +242,9 @@
     "size": 20133984,
     "commit": "b587603",
     "built": "2026-12-06T17:58:29.062Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "OnePane Dev",
