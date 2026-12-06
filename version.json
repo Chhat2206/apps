@@ -230,7 +230,9 @@
     "size": 7990662,
     "commit": "78d60f2",
     "built": "2026-12-05T17:41:19.478Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -240,16 +242,18 @@
     "size": 20124570,
     "commit": "78d60f2",
     "built": "2026-12-05T17:41:49.267Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "Planner Dev",
-    "code": 1,
+    "code": 2,
     "file": "planner-dev.apk",
-    "sha256": "2275fbd06f0c72bc5017278442a8ee24459f87d27d22d8d4b2820fdbcea2a159",
-    "size": 18412481,
-    "commit": "5bee39a",
-    "built": "2026-12-05T08:08:35.974Z",
+    "sha256": "5fe8484e51e7e84749160404480ce6679d2dc4997f5948b69787aa975ca8defd",
+    "size": 18423313,
+    "commit": "339355e",
+    "built": "2026-12-06T07:31:40.431Z",
     "src": "store-apps",
     "icon": "planner-dev.svg",
     "store": true
@@ -274,7 +278,9 @@
     "size": 7992674,
     "commit": "78d60f2",
     "built": "2026-12-05T17:42:15.009Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "cards-dev.svg",
+    "store": true
   },
   "saythai-dev": {
     "label": "SayThai Dev",
@@ -284,6 +290,8 @@
     "size": 72130889,
     "commit": "78d60f2",
     "built": "2026-12-05T17:43:05.912Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "saythai-dev.svg",
+    "store": true
   }
 }
