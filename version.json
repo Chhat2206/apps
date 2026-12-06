@@ -271,13 +271,13 @@
     "store": true
   },
   "cards-dev": {
-    "label": "Swipeshare Dev",
-    "code": 3,
+    "label": "CardTally Dev",
+    "code": 4,
     "file": "cards-dev.apk",
-    "sha256": "cc0f4d076ba2342bf586a6f008c90345d9daa6a85bc45e5303dfa4a41753555a",
-    "size": 7992674,
-    "commit": "78d60f2",
-    "built": "2026-12-05T17:42:15.009Z",
+    "sha256": "0a679ad7f39b182424e4d29863d06c9ace89a4db50d550701f402ffe3fef2f49",
+    "size": 7992910,
+    "commit": "1867bc5",
+    "built": "2026-12-06T13:59:06.008Z",
     "src": "store-apps",
     "icon": "cards-dev.svg",
     "store": true
