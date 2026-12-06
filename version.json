@@ -172,13 +172,13 @@
   },
   "restaurants": {
     "label": "Restaurants",
-    "code": 14,
+    "code": 15,
     "file": "restaurants.apk",
-    "sha256": "1c311ed346761d90281ba185d32aba529721093944a01dda7de531c93e708584",
-    "size": 413456,
-    "commit": "e0f0ca8",
-    "built": "2026-12-06T13:49:59.085Z",
-    "src": "de6e11f176c469febb503929037eaff004ec91ea77dd851917823c2534f0a31c"
+    "sha256": "9e959a8bd01bc539f3f9ff6c707b2f4f701df8a995f20d2a419e625e17f3d6fc",
+    "size": 414248,
+    "commit": "0a4e5a5",
+    "built": "2026-12-06T14:00:37.377Z",
+    "src": "82d618a765b74362ec20adc7887488246fadf082ca6c66cc302e1b9577cae8c2"
   },
   "translate": {
     "label": "Translate",
