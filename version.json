@@ -248,12 +248,12 @@
   },
   "planner-dev": {
     "label": "Planner Dev",
-    "code": 2,
+    "code": 3,
     "file": "planner-dev.apk",
-    "sha256": "5fe8484e51e7e84749160404480ce6679d2dc4997f5948b69787aa975ca8defd",
-    "size": 18423313,
-    "commit": "339355e",
-    "built": "2026-12-06T07:31:40.431Z",
+    "sha256": "9010ccfc888fb7a06144636d1687e432d3b000eeb4866a56d41abfa1db787c4a",
+    "size": 18514940,
+    "commit": "f60063c",
+    "built": "2026-12-06T08:16:54.018Z",
     "src": "store-apps",
     "icon": "planner-dev.svg",
     "store": true
