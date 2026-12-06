@@ -247,7 +247,7 @@
     "store": true
   },
   "planner-dev": {
-    "label": "Planner Dev",
+    "label": "OnePane Dev",
     "code": 3,
     "file": "planner-dev.apk",
     "sha256": "9010ccfc888fb7a06144636d1687e432d3b000eeb4866a56d41abfa1db787c4a",
@@ -292,6 +292,18 @@
     "built": "2026-12-05T17:43:05.912Z",
     "src": "store-apps",
     "icon": "saythai-dev.svg",
+    "store": true
+  },
+  "dishmap-dev": {
+    "label": "Dishmap Dev",
+    "code": 1,
+    "file": "dishmap-dev.apk",
+    "sha256": "7893d95766390c711dfd24905f448cf01d7244f3be6f3407366b1fb53207c564",
+    "size": 8041374,
+    "commit": "0d6cb22",
+    "built": "2026-12-06T14:06:10.630Z",
+    "src": "store-apps",
+    "icon": "dishmap-dev.svg",
     "store": true
   }
 }
