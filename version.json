@@ -192,13 +192,13 @@
   },
   "reddit": {
     "label": "Reddit Snoo",
-    "code": 52,
+    "code": 53,
     "file": "reddit.apk",
-    "sha256": "fac5bb14ab7652e3c8258c83e85912f886bc7fc83057aab173d3157115408323",
-    "size": 350591,
-    "commit": "68abe64",
-    "built": "2026-12-06T13:45:48.084Z",
-    "src": "10ccf3b59fedd1fa8ae9a9bd7be9350785e1ed649f9189669fa56232608ccae5"
+    "sha256": "f164b7f380c335b6ccde6dfa4adbd756668d675f9d3140ae11bda903d6c38274",
+    "size": 353075,
+    "commit": "1d1e243",
+    "built": "2026-12-06T14:46:42.399Z",
+    "src": "3f4ba2f210934c3fd6bef61a2d550a34c398ca899a0888ce7025cb6da1ffb9f6"
   },
   "morphe": {
     "label": "Family Updater",
