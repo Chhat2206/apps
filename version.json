@@ -80,13 +80,13 @@
   },
   "packing": {
     "label": "Vacation",
-    "code": 146,
+    "code": 147,
     "file": "packing.apk",
-    "sha256": "e6b742c8365968b404708945b12a2e10419d119937f1d989cf2a958ca9ac99b1",
-    "size": 998952,
-    "commit": "a6e58d6",
-    "built": "2026-12-06T08:49:37.587Z",
-    "src": "28f9d746287217a2344c38e609ba2f7300ef96068ae81a2789ec61a8c83f4346"
+    "sha256": "8429c7f7d3bb57e5b235021f3040271c3c315cfbeb47e52ef3bc6d8912fd5ebc",
+    "size": 999620,
+    "commit": "2e99ea5",
+    "built": "2026-12-06T17:51:42.888Z",
+    "src": "680613933a901a56850fbb0148cecb4fba9991f8e53069712cee4385e2cfcff3"
   },
   "control": {
     "label": "Control",
@@ -230,7 +230,9 @@
     "size": 7997708,
     "commit": "0bb7071",
     "built": "2026-12-06T16:15:40.260Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -240,7 +242,9 @@
     "size": 20127184,
     "commit": "0f08e84",
     "built": "2026-12-06T16:53:39.540Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "OnePane Dev",
