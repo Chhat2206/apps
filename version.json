@@ -234,12 +234,12 @@
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
-    "code": 7,
+    "code": 8,
     "file": "labelcam-dev.apk",
-    "sha256": "3b6a138b1ffd9669d9c0035ea995ee1a9e86768f67ee08605e3ebdb4147535fd",
-    "size": 20140844,
-    "commit": "447c34f",
-    "built": "2026-12-07T06:42:56.681Z",
+    "sha256": "0fb0057f3320d7456c281d9b005733dbda982525cc0764b839c426a9985b8185",
+    "size": 20141832,
+    "commit": "29e349c",
+    "built": "2026-12-07T06:57:19.203Z",
     "src": "store-apps"
   },
   "planner-dev": {
