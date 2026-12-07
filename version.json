@@ -224,12 +224,12 @@
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
-    "code": 7,
+    "code": 8,
     "file": "moonlink-dev.apk",
-    "sha256": "8c2a8bbe5ed19b14675126df0de2f5e3583acd059526e3e1ef929fe87fbe2aa9",
-    "size": 8006632,
-    "commit": "a2250eb",
-    "built": "2026-12-07T04:41:09.502Z",
+    "sha256": "779de3a72581c29868d9c2252576486a4607844df2c3bcaa223a7a62447c782a",
+    "size": 8008412,
+    "commit": "57c5439",
+    "built": "2026-12-07T04:53:37.075Z",
     "src": "store-apps"
   },
   "labelcam-dev": {
