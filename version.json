@@ -230,7 +230,9 @@
     "size": 8020038,
     "commit": "f28efaa",
     "built": "2026-12-07T16:25:59.168Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -240,7 +242,9 @@
     "size": 20151074,
     "commit": "a8c2c89",
     "built": "2026-12-07T15:51:15.752Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "OnePane Dev",
@@ -250,7 +254,9 @@
     "size": 18562896,
     "commit": "2027cbc",
     "built": "2026-12-07T16:02:30.922Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "planner-dev.svg",
+    "store": true
   },
   "stocks-dev": {
     "label": "Stocks Dev",
