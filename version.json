@@ -120,13 +120,13 @@
   },
   "planner": {
     "label": "Planner",
-    "code": 125,
+    "code": 126,
     "file": "planner.apk",
-    "sha256": "3dfcd59b70c652e9ecb4b348349acc3eae4b0e158251dc5ad49883f7e41da049",
-    "size": 527362,
-    "commit": "14737b2",
-    "built": "2026-12-01T11:08:31.152Z",
-    "src": "3acb26b5009dd7e63f76c419fd29ebfbf3508927302f5d71d4b1f0cb20a84b13"
+    "sha256": "730f6477556f297ddbd45a9da140616ab1830da25370f7c3ae29d1ce5407bf9d",
+    "size": 529198,
+    "commit": "e247598",
+    "built": "2026-12-07T15:09:15.346Z",
+    "src": "31cbe0f15370ae76fb016fbfe2123256a8678b1a718e2812bbee2cf6ea1a3d7a"
   },
   "warranty": {
     "label": "Warranty",
@@ -230,7 +230,9 @@
     "size": 8015152,
     "commit": "e340c21",
     "built": "2026-12-07T06:19:13.085Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -240,7 +242,9 @@
     "size": 20145164,
     "commit": "847d35a",
     "built": "2026-12-07T15:05:18.915Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "OnePane Dev",
@@ -250,7 +254,9 @@
     "size": 18532494,
     "commit": "8e157bd",
     "built": "2026-12-07T06:55:35.994Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "planner-dev.svg",
+    "store": true
   },
   "stocks-dev": {
     "label": "Stocks Dev",
