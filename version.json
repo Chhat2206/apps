@@ -120,13 +120,13 @@
   },
   "planner": {
     "label": "Planner",
-    "code": 126,
+    "code": 127,
     "file": "planner.apk",
-    "sha256": "730f6477556f297ddbd45a9da140616ab1830da25370f7c3ae29d1ce5407bf9d",
-    "size": 529198,
-    "commit": "e247598",
-    "built": "2026-12-07T15:09:15.346Z",
-    "src": "31cbe0f15370ae76fb016fbfe2123256a8678b1a718e2812bbee2cf6ea1a3d7a"
+    "sha256": "6e70a39536a6c7305958b7a967f92e93eb21c655bec95f24c7f4f5f96f34ff14",
+    "size": 529278,
+    "commit": "760261c",
+    "built": "2026-12-07T15:23:01.838Z",
+    "src": "4d0dd7815d3d2f3251445ef64bd249a36be72e505aa37030dd70aef639b89044"
   },
   "warranty": {
     "label": "Warranty",
@@ -242,7 +242,9 @@
     "size": 20146806,
     "commit": "4d06a0d",
     "built": "2026-12-07T15:18:08.184Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "store": true
   },
   "planner-dev": {
     "label": "OnePane Dev",
