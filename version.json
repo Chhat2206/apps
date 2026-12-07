@@ -246,10 +246,10 @@
     "label": "OnePane Dev",
     "code": 7,
     "file": "planner-dev.apk",
-    "sha256": "83a1e7458809da7e18fbe2358ad52001d49f699e65b5c388be1a06f56771128b",
-    "size": 18534356,
-    "commit": "df6ffb4",
-    "built": "2026-12-07T15:24:07.330Z",
+    "sha256": "6eb9fd1f240cee6f353757aded70df1926fc387548c03411dc91fd02a09ddecb",
+    "size": 18561408,
+    "commit": "911550c",
+    "built": "2026-12-07T15:24:41.970Z",
     "src": "store-apps"
   },
   "stocks-dev": {
