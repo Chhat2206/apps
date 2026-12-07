@@ -17,4 +17,4 @@
   <circle cx="12" cy="13" r="3.6" fill="url(#cor)"/><circle cx="12" cy="13" r="1.95" fill="#000"/><circle cx="12" cy="13" r="1.95" fill="none" stroke="#FFE2B4" stroke-opacity=".85" stroke-width=".24"/>
   <circle cx="19.93" cy="14.04" r="2.6" fill="url(#mg)"/><circle cx="19.93" cy="14.04" r="1.35" fill="#F4F7FF"/>
   <circle cx="9.26" cy="5.48" r="3" fill="url(#plg)"/><circle cx="9.26" cy="5.48" r="1.55" fill="url(#pl)"/>
-</g></svg>
+</g><g transform="translate(-6 -6) scale(0.3333)"><path d="M44,65 H64 A8,8 0 0 1 64,81 H44 A8,8 0 0 1 44,65 Z" fill="#E5383B" stroke="#FFFFFF" stroke-width="1.5"/><path d="M42.2,69.2 V76.8 H43.4 A3.8,3.8 0 0 0 43.4,69.2 Z M56,69.2 H51.8 V76.8 H56 M51.8,73 H55 M60.6,69.2 L63.2,76.8 L65.8,69.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

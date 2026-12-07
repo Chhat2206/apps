@@ -211,28 +211,24 @@
     "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
   },
   "vacation-dev": {
-    "label": "Vacation Dev",
-    "code": 5,
+    "label": "Kilopack Dev",
+    "code": 6,
     "file": "vacation-dev.apk",
-    "sha256": "6ab0932a679ea866609327a2842f606018969cbc47fbcf5aadf0fcecb9e50f83",
-    "size": 8571707,
-    "commit": "0a041a0",
-    "built": "2026-12-07T03:52:59.354Z",
-    "src": "store-apps",
-    "icon": "vacation-dev.svg",
-    "store": true
+    "sha256": "65c365f21256b82124a5f84fd8546bf89c211a5554274a913aefc4329b1a4e56",
+    "size": 8583435,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:07.626Z",
+    "src": "store-apps"
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
-    "code": 12,
+    "code": 13,
     "file": "moonlink-dev.apk",
-    "sha256": "fc7e5994b15900242e3d5bb08df47eb3fe567166ad949a3ac6e5bc413783cebe",
-    "size": 8015152,
-    "commit": "e340c21",
-    "built": "2026-12-07T06:19:13.085Z",
-    "src": "store-apps",
-    "icon": "moonlink-dev.svg",
-    "store": true
+    "sha256": "58186176c8c998252cb340ef873afa37854ba99548cab226f4ad91d883f25a5d",
+    "size": 8016918,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:07.041Z",
+    "src": "store-apps"
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -250,58 +246,50 @@
     "label": "OnePane Dev",
     "code": 7,
     "file": "planner-dev.apk",
-    "sha256": "6eb9fd1f240cee6f353757aded70df1926fc387548c03411dc91fd02a09ddecb",
-    "size": 18561408,
-    "commit": "911550c",
-    "built": "2026-12-07T15:23:27.996Z",
+    "sha256": "83a1e7458809da7e18fbe2358ad52001d49f699e65b5c388be1a06f56771128b",
+    "size": 18534356,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:07.330Z",
     "src": "store-apps"
   },
   "stocks-dev": {
     "label": "Stocks Dev",
-    "code": 2,
+    "code": 3,
     "file": "stocks-dev.apk",
-    "sha256": "cb9ffe6d29ddf09baf1f58ba359320a7c165873ed6c6529bb05b24595424cc62",
-    "size": 8184184,
-    "commit": "0a041a0",
-    "built": "2026-12-07T03:52:01.701Z",
-    "src": "store-apps",
-    "icon": "stocks-dev.svg",
-    "store": true
+    "sha256": "f5e8b87d332686c56e6e3478029dc8f553035d06250c685bb66c8c3b97920c6a",
+    "size": 8186542,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:07.471Z",
+    "src": "store-apps"
   },
   "cards-dev": {
     "label": "CardTally Dev",
-    "code": 5,
+    "code": 6,
     "file": "cards-dev.apk",
-    "sha256": "7c13596d37d720d6095fb2ff67938c06be90fdf6db8410804f9889637820f5af",
-    "size": 7999604,
-    "commit": "0a041a0",
-    "built": "2026-12-07T03:46:00.410Z",
-    "src": "store-apps",
-    "icon": "cards-dev.svg",
-    "store": true
+    "sha256": "a099e079640201342f6948174d055abda77e066454c75e46e5647de93be2f59d",
+    "size": 8001966,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:06.906Z",
+    "src": "store-apps"
   },
   "saythai-dev": {
     "label": "SayThai Dev",
-    "code": 3,
+    "code": 4,
     "file": "saythai-dev.apk",
-    "sha256": "6c8ca9ee897bf1ad6bc53dc92f66b10fcb7fc61a61e6f7882c47f64539445ba7",
-    "size": 72135011,
-    "commit": "0a041a0",
-    "built": "2026-12-07T03:54:31.752Z",
-    "src": "store-apps",
-    "icon": "saythai-dev.svg",
-    "store": true
+    "sha256": "7309170b947dd893eedae1331b0576abba24154055df3d551e1e809169e5ebb3",
+    "size": 72137385,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:08.544Z",
+    "src": "store-apps"
   },
   "dishmap-dev": {
     "label": "Dishmap Dev",
-    "code": 2,
+    "code": 3,
     "file": "dishmap-dev.apk",
-    "sha256": "0f5874560b7a56f8ef20f2424b3c2db915fbba7f1231595a68ef5a4d6e01e955",
-    "size": 8047278,
-    "commit": "0a041a0",
-    "built": "2026-12-07T03:56:11.048Z",
-    "src": "store-apps",
-    "icon": "dishmap-dev.svg",
-    "store": true
+    "sha256": "a4e2ab09e621d10369e094e3c0c3d373273609fe35c103fd2aae57de4e8a6143",
+    "size": 8049664,
+    "commit": "df6ffb4",
+    "built": "2026-12-07T15:24:08.735Z",
+    "src": "store-apps"
   }
 }
