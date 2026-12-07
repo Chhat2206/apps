@@ -246,15 +246,13 @@
   },
   "planner-dev": {
     "label": "OnePane Dev",
-    "code": 7,
+    "code": 8,
     "file": "planner-dev.apk",
-    "sha256": "6eb9fd1f240cee6f353757aded70df1926fc387548c03411dc91fd02a09ddecb",
-    "size": 18561408,
-    "commit": "911550c",
-    "built": "2026-12-07T15:24:41.970Z",
-    "src": "store-apps",
-    "icon": "planner-dev.svg",
-    "store": true
+    "sha256": "db73d77539b15591edb4785dcfd911a42d503f4e9ae98dde417b8569639add7a",
+    "size": 18562896,
+    "commit": "2027cbc",
+    "built": "2026-12-07T16:02:30.922Z",
+    "src": "store-apps"
   },
   "stocks-dev": {
     "label": "Stocks Dev",
