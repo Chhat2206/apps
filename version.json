@@ -100,13 +100,13 @@
   },
   "deal": {
     "label": "Better Deal",
-    "code": 75,
+    "code": 76,
     "file": "deal.apk",
-    "sha256": "cf0bd98cf60be4abd62831aeb875d57cc44d1a8c3cfa1cfc00a42954d5ca330b",
-    "size": 269194,
-    "commit": "2ef19a8",
-    "built": "2026-12-03T16:41:11.949Z",
-    "src": "75926e376844fdd0266c79e7d17e9cb00f1720aeb962bcd99567c60f09adba3d"
+    "sha256": "de8fabb21259041417cb0fb0076aae89b84fd9d10ab25efc982f7f8d511d3721",
+    "size": 15121505,
+    "commit": "362a9a9",
+    "built": "2026-12-07T15:26:56.618Z",
+    "src": "96d71006c8f8c8b088cbb9a623f9534ce9a36777b20b464bb72f092cb1715e6f"
   },
   "birthdays": {
     "label": "Birthdays",
@@ -211,14 +211,16 @@
     "src": "42104d85e0efab2708d5d3bfe2bfe8347df5b291d5c4d3ac8b52ae2ccd50b786"
   },
   "vacation-dev": {
-    "label": "Kilopack Dev",
+    "label": "Vacation Dev",
     "code": 6,
     "file": "vacation-dev.apk",
     "sha256": "65c365f21256b82124a5f84fd8546bf89c211a5554274a913aefc4329b1a4e56",
     "size": 8583435,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:07.626Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "vacation-dev.svg",
+    "store": true
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
@@ -228,7 +230,9 @@
     "size": 8016918,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:07.041Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
@@ -250,7 +254,9 @@
     "size": 18561408,
     "commit": "911550c",
     "built": "2026-12-07T15:24:41.970Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "planner-dev.svg",
+    "store": true
   },
   "stocks-dev": {
     "label": "Stocks Dev",
@@ -260,7 +266,9 @@
     "size": 8186542,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:07.471Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "stocks-dev.svg",
+    "store": true
   },
   "cards-dev": {
     "label": "CardTally Dev",
@@ -270,7 +278,9 @@
     "size": 8001966,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:06.906Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "cards-dev.svg",
+    "store": true
   },
   "saythai-dev": {
     "label": "SayThai Dev",
@@ -280,7 +290,9 @@
     "size": 72137385,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:08.544Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "saythai-dev.svg",
+    "store": true
   },
   "dishmap-dev": {
     "label": "Dishmap Dev",
@@ -290,6 +302,8 @@
     "size": 8049664,
     "commit": "df6ffb4",
     "built": "2026-12-07T15:24:08.735Z",
-    "src": "store-apps"
+    "src": "store-apps",
+    "icon": "dishmap-dev.svg",
+    "store": true
   }
 }
