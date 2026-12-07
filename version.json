@@ -236,15 +236,13 @@
   },
   "labelcam-dev": {
     "label": "LabelCam Dev",
-    "code": 11,
+    "code": 12,
     "file": "labelcam-dev.apk",
-    "sha256": "850b335b9764e67980c30fa539a62673c4eb3903e733d4035c9fa5d7b37e2eb4",
-    "size": 20145164,
-    "commit": "847d35a",
-    "built": "2026-12-07T15:05:18.915Z",
-    "src": "store-apps",
-    "icon": "labelcam-dev.svg",
-    "store": true
+    "sha256": "a6ec0a497604bc2d647abae31037b14391a85c87fd67a2846fcf280485cafe48",
+    "size": 20146806,
+    "commit": "4d06a0d",
+    "built": "2026-12-07T15:18:08.184Z",
+    "src": "store-apps"
   },
   "planner-dev": {
     "label": "OnePane Dev",
