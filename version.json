@@ -30,13 +30,13 @@
   },
   "card-tracker": {
     "label": "Credit Card",
-    "code": 115,
+    "code": 116,
     "file": "card-tracker.apk",
-    "sha256": "0673b27924717e9ec9531827785339cf409bcc95cf007cc05eb3e1824c8243dd",
-    "size": 81722888,
-    "commit": "424265a",
-    "built": "2026-12-08T09:03:14.232Z",
-    "src": "23fcbfefb1f324bf01dc5123214a23d0cd8a9d0369b5615032d6c7a70e0bee1a"
+    "sha256": "47777c2503eda593d636fcf43c1f6a9a4984e5ec83c0c53ee129a7b08da2e39f",
+    "size": 279175,
+    "commit": "4f8d3d7",
+    "built": "2026-12-08T09:07:52.737Z",
+    "src": "a9707c1d1a560d80c6790d4e9413ac4916bcf4bcad82ce3e9d3a85f45decb93b"
   },
   "musu": {
     "label": "Work Tracker",
