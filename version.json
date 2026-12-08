@@ -120,13 +120,13 @@
   },
   "planner": {
     "label": "Planner",
-    "code": 128,
+    "code": 129,
     "file": "planner.apk",
-    "sha256": "fbe88412a1e828cf01cda7373f3334902d1c9caaea2d86b222de07e6d8f5e1d6",
-    "size": 539546,
-    "commit": "8801ad2",
-    "built": "2026-12-08T08:06:14.823Z",
-    "src": "da4fdfbbc8c09e551930608f6d750dceb2f555b0eed7d6bce329000f15808a3b"
+    "sha256": "04c925272720152203b53aac373ca9eba3cc721b37fa42d365ac5cd222eed6d6",
+    "size": 543386,
+    "commit": "beb117b",
+    "built": "2026-12-08T09:10:14.598Z",
+    "src": "60a16739b3319e812dbc1762ef3c02f1eeeec69ee4bba89433152969e29df26c"
   },
   "warranty": {
     "label": "Warranty",
