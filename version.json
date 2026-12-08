@@ -118,16 +118,6 @@
     "built": "2026-11-29T14:06:00.527Z",
     "src": "0a6035f19fae764550feb6e85b54e3a4c1284a1451bf54ef4b6530857feda563"
   },
-  "planner": {
-    "label": "Planner",
-    "code": 131,
-    "file": "planner.apk",
-    "sha256": "4a88c1f9fdf5a131bd3be4851cb8d711d45bbbe32ab89cedac2cc82ae063e9c6",
-    "size": 543682,
-    "commit": "6ecb0ed",
-    "built": "2026-12-08T09:56:00.086Z",
-    "src": "740e6328b9e2446a5411c9830eadfc673537e45362b82617f03e66dcaa68ff93"
-  },
   "warranty": {
     "label": "Warranty",
     "code": 41,
