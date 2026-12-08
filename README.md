@@ -24,7 +24,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Planner](https://chhat2206.github.io/apps/planner.apk) | 128 | 2026-12-08 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 54 | 2026-12-06 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 20 | 2026-12-06 |
-| [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 4 | 2026-12-07 |
+| [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 5 | 2026-12-08 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 3 | 2026-12-07 |
 | [Translate](https://chhat2206.github.io/apps/translate.apk) | 15 | 2026-11-28 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 147 | 2026-12-06 |
