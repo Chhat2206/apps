@@ -18,7 +18,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 404 | 2026-12-08 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 20 | 2026-12-08 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 32 | 2026-11-27 |
-| [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 18 | 2026-12-08 |
+| [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 19 | 2026-12-08 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 54 | 2026-12-06 |
