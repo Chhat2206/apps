@@ -274,12 +274,12 @@
   },
   "saythai-dev": {
     "label": "SayThai Dev",
-    "code": 7,
+    "code": 8,
     "file": "saythai-dev.apk",
-    "sha256": "db138ab4699a8daad96ed8843fb91aeeb54969a3bcad380f96b03503a4bba904",
-    "size": 72141965,
-    "commit": "f04c808",
-    "built": "2026-12-08T19:30:37.711Z",
+    "sha256": "49613d8df368a4c623ffe4ef92a804ae0f15d3b6e345664d28d8f0c0ca350a69",
+    "size": 72166030,
+    "commit": "2fadb2a",
+    "built": "2026-12-09T15:09:00.541Z",
     "src": "store-apps",
     "icon": "saythai-dev.svg",
     "store": true
