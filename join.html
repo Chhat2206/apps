@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join a shared sheet</title>
+<!-- The link in a CardTally invite (Google's share email, 2026-12-09: "join just by … click checkmark to join"):
+     join.html#cards/<sheet id>. It hands the id to the app through an intent:// link (cardtally://join/<id>, any
+     CardTally build that is installed), and to Google Play when none is. The id stays in the # part, which the browser
+     never sends to this site. Source: store-apps tools/pages/join.html, copied here by tools/dev-publish.mjs. -->
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #000; color: #F2F4F8; font: 18px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px 22px; text-align: center; }
+  .logo { width: 72px; height: 72px; border-radius: 22px; background: #1C2140; display: grid; place-items: center; margin-bottom: 22px; }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  p { margin: 0 0 28px; color: #A9AFB8; }
+  a.big { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 420px; min-height: 64px; border-radius: 20px; background: #4F5BDA; color: #fff; font-size: 21px; font-weight: 700; text-decoration: none; }
+  a.plain { margin-top: 18px; color: #9DAAFF; font-size: 17px; text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="logo"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9DAAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></div>
+  <h1 id="title">Opening CardTally</h1>
+  <p id="lead">Join the shared sheet in the app.</p>
+  <a class="big" id="open" href="#">Open CardTally</a>
+  <a class="plain" id="get" href="https://play.google.com/store/apps/details?id=com.chhat.store.cards">Get CardTally on Google Play</a>
+<script>
+  var APPS = { cards: { name: 'CardTally', scheme: 'cardtally', pkg: 'com.chhat.store.cards' } }
+  var m = /^#([a-z]+)\/([A-Za-z0-9_-]{20,})$/.exec(location.hash)
+  var app = m && APPS[m[1]]
+  if (!app) {
+    document.getElementById('title').textContent = 'This link is not whole'
+    document.getElementById('lead').textContent = 'Open the email again and tap the whole link.'
+    document.getElementById('open').hidden = true
+  } else {
+    var play = 'https://play.google.com/store/apps/details?id=' + app.pkg
+    var url = 'intent://join/' + m[2] + '#Intent;scheme=' + app.scheme + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
+    document.getElementById('open').href = /Android/i.test(navigator.userAgent) ? url : play
+    document.getElementById('get').href = play
+    if (/Android/i.test(navigator.userAgent)) location.replace(url)
+    else { document.getElementById('title').textContent = 'Open this on your phone'; document.getElementById('lead').textContent = 'CardTally is an Android app.'; document.getElementById('open').hidden = true }
+  }
+</script>
+</body>
+</html>
