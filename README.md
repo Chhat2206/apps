@@ -30,6 +30,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 7 | 2026-12-08 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 53 | 2026-11-30 |
-| [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 75 | 2026-12-02 |
+| [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 76 | 2026-12-09 |
 
 Published automatically by CI from a private repo.

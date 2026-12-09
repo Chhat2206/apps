@@ -40,13 +40,13 @@
   },
   "musu": {
     "label": "Work Tracker",
-    "code": 75,
+    "code": 76,
     "file": "musu.apk",
-    "sha256": "6fb2125f6f2909e59ce84d4c3066f4ca5fe8bfa7cf2998a8a3096a9e4276862a",
-    "size": 203957,
-    "commit": "74a22ad",
-    "built": "2026-12-02T10:17:00.175Z",
-    "src": "97d5ee72ab3b08dd546f06ba59cdb82ca844a428cfe2d3d7595dc11872be4745"
+    "sha256": "146ef01ec88586cb3e4aa366d96997f7707498ae317427f1192375d458310d4b",
+    "size": 228663,
+    "commit": "74baa8c",
+    "built": "2026-12-09T14:56:33.839Z",
+    "src": "b4dfef5fe42ccb1f022821a2a5d68100114abdb0a62f89221e61b583edf9f9f2"
   },
   "collection": {
     "label": "Papa's Collection",
