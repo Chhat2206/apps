@@ -170,16 +170,6 @@
     "built": "2026-12-08T19:08:03.820Z",
     "src": "9c3d202b6c5eaa266ce39751920dd9f154f0b290fec2b7a71ed4a4ff353f3869"
   },
-  "translate": {
-    "label": "Translate",
-    "code": 15,
-    "file": "translate.apk",
-    "sha256": "27d9ab5d963d627d43b9346c637a1f405599df4f63a10dfa9bebfa8df00bd691",
-    "size": 529876,
-    "commit": "2c0f205",
-    "built": "2026-11-28T08:02:04.890Z",
-    "src": "31fdc7fd36ad1dd9d11a338e400c03e5feb89aed9f0d9099757c6ccd6d37b737"
-  },
   "reddit": {
     "label": "Reddit Snoo",
     "code": 57,
