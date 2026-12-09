@@ -21,7 +21,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 20 | 2026-12-08 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
-| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 55 | 2026-12-08 |
+| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 56 | 2026-12-09 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 21 | 2026-12-08 |
 | [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 7 | 2026-12-08 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 3 | 2026-12-07 |
