@@ -22,13 +22,19 @@
 </style>
 </head>
 <body>
-  <div class="logo"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9DAAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></div>
+  <div class="logo"><svg id="icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9DAAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></div>
   <h1 id="title">Opening CardTally</h1>
   <p id="lead">Join the shared sheet in the app.</p>
   <a class="big" id="open" href="#">Open CardTally</a>
   <a class="plain" id="get" href="https://play.google.com/store/apps/details?id=com.chhat.store.cards">Get CardTally on Google Play</a>
 <script>
-  var APPS = { cards: { name: 'CardTally', scheme: 'cardtally', pkg: 'com.chhat.store.cards' } }
+  /* Each app that sends invites: CardTally (#cards/<id>) and Kilopack (#vacation/<id>, 2026-12-10), each in its own
+     colour with its own Lucide icon (credit-card, luggage). */
+  var APPS = {
+    cards: { name: 'CardTally', scheme: 'cardtally', pkg: 'com.chhat.store.cards' },
+    vacation: { name: 'Kilopack', scheme: 'kilopack', pkg: 'com.chhat.store.vacation', tile: '#3A1A0A', ink: '#FDBA74', button: '#C2410C',
+      icon: '<path d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"/><path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"/><path d="M10 20h4"/><circle cx="16" cy="20" r="2"/><circle cx="8" cy="20" r="2"/>' }
+  }
   var m = /^#([a-z]+)\/([A-Za-z0-9_-]{20,})$/.exec(location.hash)
   var app = m && APPS[m[1]]
   if (!app) {
@@ -36,12 +42,16 @@
     document.getElementById('lead').textContent = 'Open the email again and tap the whole link.'
     document.getElementById('open').hidden = true
   } else {
+    document.getElementById('title').textContent = 'Opening ' + app.name
+    document.getElementById('open').textContent = 'Open ' + app.name
+    document.getElementById('get').textContent = 'Get ' + app.name + ' on Google Play'
+    if (app.icon) { var ic = document.getElementById('icon'); ic.innerHTML = app.icon; ic.setAttribute('stroke', app.ink); document.querySelector('.logo').style.background = app.tile; document.getElementById('open').style.background = app.button; document.getElementById('get').style.color = app.ink }
     var play = 'https://play.google.com/store/apps/details?id=' + app.pkg
     var url = 'intent://join/' + m[2] + '#Intent;scheme=' + app.scheme + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
     document.getElementById('open').href = /Android/i.test(navigator.userAgent) ? url : play
     document.getElementById('get').href = play
     if (/Android/i.test(navigator.userAgent)) location.replace(url)
-    else { document.getElementById('title').textContent = 'Open this on your phone'; document.getElementById('lead').textContent = 'CardTally is an Android app.'; document.getElementById('open').hidden = true }
+    else { document.getElementById('title').textContent = 'Open this on your phone'; document.getElementById('lead').textContent = app.name + ' is an Android app.'; document.getElementById('open').hidden = true }
   }
 </script>
 </body>
