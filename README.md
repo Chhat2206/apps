@@ -7,7 +7,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 73 | 2026-11-27 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 79 | 2026-12-08 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
-| [CardTally Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 32 | 2026-12-09 |
+| [CardTally Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 33 | 2026-12-10 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 76 | 2026-12-09 |
 | [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 118 | 2026-12-10 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 5 | 2026-12-09 |
@@ -26,7 +26,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 10 | 2026-12-09 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 4 | 2026-12-09 |
 | [Vacation](https://chhat2206.github.io/apps/packing.apk) | 147 | 2026-12-06 |
-| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 10 | 2026-12-09 |
+| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 11 | 2026-12-10 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 53 | 2026-11-30 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 76 | 2026-12-09 |
