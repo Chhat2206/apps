@@ -9,7 +9,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
 | [CardTally Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 32 | 2026-12-09 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 76 | 2026-12-09 |
-| [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 117 | 2026-12-08 |
+| [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 118 | 2026-12-10 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 5 | 2026-12-09 |
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
 | [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
