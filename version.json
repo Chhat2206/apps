@@ -140,13 +140,13 @@
   },
   "weight": {
     "label": "Weight",
-    "code": 53,
+    "code": 54,
     "file": "weight.apk",
-    "sha256": "0234ed69537bc336b002563e31221426fb83f3d7726aec1c048edf4c581d4229",
-    "size": 655092,
-    "commit": "1f8190a",
-    "built": "2026-11-30T04:02:31.776Z",
-    "src": "c7fa085cc8d7bef934c45713109a2179455d2bbd336f5e138ea34a98a49d74ac"
+    "sha256": "f7531515cfd47fbe62ade246335574595d2ff478e3420c254a6132df63d688de",
+    "size": 656960,
+    "commit": "32b930d",
+    "built": "2026-12-10T05:28:07.282Z",
+    "src": "bd262d0e2bc75cc34468daaf62d2adb0116cf51ffcca8966c07c274b38c6de76"
   },
   "friends": {
     "label": "Friends Launcher",
