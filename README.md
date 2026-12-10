@@ -17,7 +17,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [LabelCam Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 17 | 2026-12-09 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 404 | 2026-12-08 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 28 | 2026-12-09 |
-| [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 35 | 2026-12-10 |
+| [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 36 | 2026-12-10 |
 | [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 21 | 2026-12-09 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
