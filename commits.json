@@ -1,96 +1,96 @@
 {
- "total": 3000,
- "week": 228,
+ "total": 3004,
+ "week": 232,
  "since": "2026-08-19",
  "last": "2026-12-11",
- "head": "391ede9",
+ "head": "58b90ab",
  "apps": [
   {
    "name": "Stocks",
    "version": 467,
-   "share": 0.15566666666666668,
+   "share": 0.15545938748335553,
    "last": "2026-12-11"
   },
   {
    "name": "Worktracker",
-   "version": 360,
-   "share": 0.12,
-   "last": "2026-12-01"
+   "version": 361,
+   "share": 0.12017310252996005,
+   "last": "2026-12-11"
   },
   {
    "name": "Games",
    "version": 356,
-   "share": 0.11866666666666667,
+   "share": 0.118508655126498,
    "last": "2026-12-10"
   },
   {
    "name": "Papa",
    "version": 201,
-   "share": 0.067,
+   "share": 0.06691078561917443,
    "last": "2026-11-27"
   },
   {
    "name": "Vacation",
    "version": 177,
-   "share": 0.059,
+   "share": 0.05892143808255659,
    "last": "2026-12-07"
   },
   {
    "name": "Papa's Collection",
    "version": 138,
-   "share": 0.046,
+   "share": 0.045938748335552594,
    "last": "2026-11-27"
   },
   {
    "name": "Control",
-   "version": 118,
-   "share": 0.03933333333333333,
+   "version": 119,
+   "share": 0.0396138482023968,
    "last": "2026-12-11"
   },
   {
    "name": "Credit Card",
    "version": 107,
-   "share": 0.035666666666666666,
+   "share": 0.03561917443408788,
    "last": "2026-12-10"
   },
   {
    "name": "Better Deal",
    "version": 93,
-   "share": 0.031,
+   "share": 0.030958721704394142,
    "last": "2026-12-08"
   },
   {
    "name": "Ad Block",
-   "version": 78,
-   "share": 0.026,
+   "version": 79,
+   "share": 0.0262982689747004,
    "last": "2026-12-11"
   },
   {
    "name": "Hub on the phone",
    "version": 38,
-   "share": 0.012666666666666666,
+   "share": 0.012649800266311585,
    "last": "2026-11-25"
   },
   {
    "name": "Work Tracker phone",
    "version": 35,
-   "share": 0.011666666666666667,
+   "share": 0.011651131824234355,
    "last": "2026-12-09"
   },
   {
    "name": "Mumma",
    "version": 31,
-   "share": 0.010333333333333333,
+   "share": 0.010319573901464714,
    "last": "2026-12-10"
   },
   {
    "name": "Birthdays",
    "version": 14,
-   "share": 0.004666666666666667,
+   "share": 0.004660452729693742,
    "last": "2026-11-29"
   }
  ],
- "built": "2026-12-11T04:52:10.933Z",
+ "built": "2026-12-11T05:01:49.254Z",
  "play": {
   "total": 331,
   "week": 232,
