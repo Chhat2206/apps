@@ -15,7 +15,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
 | [LabelCam Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 17 | 2026-12-09 |
-| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 408 | 2026-12-11 |
+| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 409 | 2026-12-11 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 29 | 2026-12-10 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 36 | 2026-12-10 |
 | [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 21 | 2026-12-09 |
