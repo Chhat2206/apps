@@ -70,13 +70,13 @@
   },
   "adblock": {
     "label": "Ad Block",
-    "code": 73,
+    "code": 74,
     "file": "adblock.apk",
-    "sha256": "c616cbd96a9a142fee19f62b9d54094fc13a20d7e767691bb84df1ae44b0022d",
-    "size": 225880,
-    "commit": "1001174",
-    "built": "2026-11-27T05:43:54.622Z",
-    "src": "a4ca5b9ee8e5c6551d6e774022f10c508433ff827889cfda68aef2e199c78aec"
+    "sha256": "706c7f8fc3623d8db3d832388eab731420c1ea24f2b448a8bc9b14886973b1ff",
+    "size": 230936,
+    "commit": "902c0c0",
+    "built": "2026-12-12T04:20:30.435Z",
+    "src": "1216b314651729713cb68efa49b421428d32538f4041edcdf6d28fb840126cbc"
   },
   "packing": {
     "label": "Vacation",

@@ -4,7 +4,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 
 | App | Build | Updated |
 | --- | --- | --- |
-| [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 73 | 2026-11-27 |
+| [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 74 | 2026-12-12 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 79 | 2026-12-08 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
 | [CardTally Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 36 | 2026-12-11 |
