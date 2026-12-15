@@ -12,7 +12,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Credit Card](https://chhat2206.github.io/apps/card-tracker.apk) | 118 | 2026-12-10 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 5 | 2026-12-09 |
 | [Family Updater](https://chhat2206.github.io/apps/morphe.apk) | 13 | 2026-11-28 |
-| [Friends Launcher](https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe) | 43 | 2026-11-21 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
 | [LabelCam Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 19 | 2026-12-11 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 409 | 2026-12-11 |

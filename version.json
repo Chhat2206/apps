@@ -148,18 +148,6 @@
     "built": "2026-12-12T04:56:08.034Z",
     "src": "842c11b09078d1c128c9b86db1bbeb99e0a58c51e84431274780b72b7f1d4207"
   },
-  "friends": {
-    "label": "Friends Launcher",
-    "code": 43,
-    "file": "Friends-Launcher.exe",
-    "url": "https://github.com/Chhat2206/apps/releases/download/friends-launcher/Friends-Launcher.exe",
-    "icon": "friends.png",
-    "platform": "windows",
-    "sha256": "ecfaa0355d638d31d5fe9b12ea0926f3595b2efe6f1c7abca25f143cc145bc08",
-    "size": 79711846,
-    "commit": "718372c8",
-    "built": "2026-11-21T06:55:48.229Z"
-  },
   "restaurants": {
     "label": "Restaurants",
     "code": 21,
