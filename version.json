@@ -273,5 +273,15 @@
     "src": "store-apps",
     "icon": "dishmap-dev.svg",
     "store": true
+  },
+  "thai": {
+    "label": "Thai by Ear",
+    "code": 1,
+    "file": "thai.apk",
+    "sha256": "e9eb6909aaf200cc148c952d0369ab302d0bf7efb913fd394be2f93da683d059",
+    "size": 7871835,
+    "commit": "fe57562",
+    "built": "2026-12-15T16:55:19.755Z",
+    "src": "25328a66a5035bb0a2fb50feae4b827474612cff8ebdbdd69c0bbec015782c0c"
   }
 }
