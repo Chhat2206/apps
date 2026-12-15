@@ -80,13 +80,13 @@
   },
   "packing": {
     "label": "Vacation",
-    "code": 147,
+    "code": 148,
     "file": "packing.apk",
-    "sha256": "8429c7f7d3bb57e5b235021f3040271c3c315cfbeb47e52ef3bc6d8912fd5ebc",
-    "size": 999620,
-    "commit": "2e99ea5",
-    "built": "2026-12-06T17:51:42.888Z",
-    "src": "680613933a901a56850fbb0148cecb4fba9991f8e53069712cee4385e2cfcff3"
+    "sha256": "f4eec9200d9c4f294fe1f82af252670f2d41e7720e67e036204fddd98aac3649",
+    "size": 1002412,
+    "commit": "98fdc24",
+    "built": "2026-12-15T19:43:13.575Z",
+    "src": "71a108fc4318fc1de7754360708d6dab2b991859e2ce257ee2293e9209996170"
   },
   "control": {
     "label": "Control",

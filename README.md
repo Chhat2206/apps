@@ -25,7 +25,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [SayThai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 10 | 2026-12-09 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 4 | 2026-12-09 |
 | [Thai by Ear](https://chhat2206.github.io/apps/thai.apk) | 3 | 2026-12-15 |
-| [Vacation](https://chhat2206.github.io/apps/packing.apk) | 147 | 2026-12-06 |
+| [Vacation](https://chhat2206.github.io/apps/packing.apk) | 148 | 2026-12-15 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 14 | 2026-12-15 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 56 | 2026-12-12 |
