@@ -216,12 +216,12 @@
   },
   "planner-dev": {
     "label": "OnePane Dev",
-    "code": 25,
+    "code": 26,
     "file": "planner-dev.apk",
-    "sha256": "919b4315f7860243952b855bd75097a2ec26eb954d17455df4ee35504e9426fb",
-    "size": 18675617,
-    "commit": "0bbe382",
-    "built": "2026-12-16T13:25:12.699Z",
+    "sha256": "8a7ce0b8e928b41bde008f8b0ed3bb1db7218f26f0d13813b97905501ab98e05",
+    "size": 18677213,
+    "commit": "b0ec075",
+    "built": "2026-12-16T15:34:10.474Z",
     "src": "store-apps",
     "icon": "planner-dev.svg",
     "store": true
