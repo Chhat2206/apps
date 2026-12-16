@@ -1,13 +1,13 @@
 {
   "stocks": {
     "label": "Ledger",
-    "code": 412,
+    "code": 413,
     "file": "stocks.apk",
-    "sha256": "3c543c2a3831a737196b1e5b61d22783df25dfb5583e89b919ef8da24238dba7",
-    "size": 9116429,
-    "commit": "df71903",
-    "built": "2026-12-16T08:05:40.859Z",
-    "src": "b551ccc7f2eb3d83b92854b769920294f1b365dc6c5fdbed04b054bf31d7a715"
+    "sha256": "9571fcf17a13881ea81b4914f4d4a8ab6b983a4fcd896205748aeaf5f486fb3c",
+    "size": 9117537,
+    "commit": "f3dc3ce",
+    "built": "2026-12-16T08:25:11.568Z",
+    "src": "175841533c793697df2370f4e7925b581a4ac8738e0e604b4e2b8b7f4fb5ccca"
   },
   "papa": {
     "label": "Papa's book",
