@@ -28,16 +28,6 @@
     "commit": "afbe1fe",
     "built": "2026-09-29T10:05:53.081Z"
   },
-  "card-tracker": {
-    "label": "Credit Card",
-    "code": 118,
-    "file": "card-tracker.apk",
-    "sha256": "cd295855a0bda1e3fcdfb4108a49e1a55b26be606cee96c3775f0f87e41298c7",
-    "size": 81724496,
-    "commit": "67ecc8d",
-    "built": "2026-12-10T03:44:31.146Z",
-    "src": "7eaa3cd729dcdf94f915fd299794a7e8db7b206f78512217719f8086306d47a2"
-  },
   "musu": {
     "label": "Work Tracker",
     "code": 80,
