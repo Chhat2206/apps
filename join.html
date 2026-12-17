@@ -48,9 +48,15 @@
     if (app.icon) { var ic = document.getElementById('icon'); ic.innerHTML = app.icon; ic.setAttribute('stroke', app.ink); document.querySelector('.logo').style.background = app.tile; document.getElementById('open').style.background = app.button; document.getElementById('get').style.color = app.ink }
     var play = 'https://play.google.com/store/apps/details?id=' + app.pkg
     var url = 'intent://join/' + m[2] + '#Intent;scheme=' + app.scheme + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
-    document.getElementById('open').href = /Android/i.test(navigator.userAgent) ? url : play
+    /* An Android tablet's browser asks for desktop sites (Samsung's Chrome does by default), so its user agent says
+       Linux, not Android (2026-12-17: the Tab S9+ showed "Open this on your phone"): a touch screen on Linux, or
+       Client Hints saying Android, counts as Android too. */
+    var ua = navigator.userAgent
+    var android = /Android/i.test(ua) || (navigator.userAgentData && navigator.userAgentData.platform === 'Android') ||
+      (/Linux/i.test(ua) && !/CrOS/i.test(ua) && navigator.maxTouchPoints > 1)
+    document.getElementById('open').href = android ? url : play
     document.getElementById('get').href = play
-    if (/Android/i.test(navigator.userAgent)) location.replace(url)
+    if (android) location.replace(url)
     else { document.getElementById('title').textContent = 'Open this on your phone'; document.getElementById('lead').textContent = app.name + ' is an Android app.'; document.getElementById('open').hidden = true }
   }
 </script>
