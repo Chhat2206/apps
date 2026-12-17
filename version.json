@@ -240,12 +240,12 @@
   },
   "cards-dev": {
     "label": "CardTally Dev",
-    "code": 45,
+    "code": 46,
     "file": "cards-dev.apk",
-    "sha256": "67aa46374eb2ddea2ace05f0059df2a4dfa944bd3b0bfa01373ea40e054ccee8",
-    "size": 87026139,
-    "commit": "b157034",
-    "built": "2026-12-17T07:58:07.038Z",
+    "sha256": "a7c09759864d0688ffa56bea52a81dbfcfd604dce1a9a1873f6ffc684990be4e",
+    "size": 87026515,
+    "commit": "fad8ce1",
+    "built": "2026-12-17T09:28:42.046Z",
     "src": "store-apps",
     "icon": "cards-dev.svg",
     "store": true
