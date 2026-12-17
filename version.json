@@ -194,18 +194,6 @@
     "icon": "labelcam-dev.svg",
     "store": true
   },
-  "planner-dev": {
-    "label": "OnePane Dev",
-    "code": 30,
-    "file": "planner-dev.apk",
-    "sha256": "7d7ff7a7ddfd8843de67e5632ee91951737ac033bdf51471818eead8ea529b36",
-    "size": 18688668,
-    "commit": "736e019",
-    "built": "2026-12-17T10:18:05.709Z",
-    "src": "store-apps",
-    "icon": "planner-dev.svg",
-    "store": true
-  },
   "stocks-dev": {
     "label": "Stocks Dev",
     "code": 4,
