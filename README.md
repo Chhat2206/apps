@@ -21,7 +21,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 21 | 2026-12-08 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 5 | 2026-12-18 |
 | [Thai by Ear](https://chhat2206.github.io/apps/thai.apk) | 5 | 2026-12-18 |
-| [Vacation](https://chhat2206.github.io/apps/packing.apk) | 148 | 2026-12-15 |
+| [Vacation](https://chhat2206.github.io/apps/packing.apk) | 149 | 2026-12-18 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 20 | 2026-12-18 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 56 | 2026-12-12 |
