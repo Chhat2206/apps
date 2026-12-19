@@ -220,12 +220,12 @@
   },
   "thai": {
     "label": "Thai by Ear",
-    "code": 10,
+    "code": 11,
     "file": "thai.apk",
-    "sha256": "08276ad890183bd981419abb30f571787b31f93c4323183368d9355738ddbeef",
-    "size": 80203869,
-    "commit": "29c8c62",
-    "built": "2026-12-19T18:38:58.942Z",
-    "src": "66e6ef238cb76e642d04883c15c7095673271117f887f4bacc4b55a8a856d167"
+    "sha256": "82d87d52e0a03fdd68e593e4dc7116326f5e64fc4205c017c76153c4c3e9cb27",
+    "size": 1391660,
+    "commit": "f4ab3bf",
+    "built": "2026-12-19T19:49:06.506Z",
+    "src": "f1971bf1b7f05a5af670b64accebea56d34927e295e2277cee6dc34937ebdff7"
   }
 }
