@@ -170,30 +170,6 @@
     "icon": "vacation-dev.svg",
     "store": true
   },
-  "moonlink-dev": {
-    "label": "Moonlink Dev",
-    "code": 30,
-    "file": "moonlink-dev.apk",
-    "sha256": "d1034e951bede0f470c94c31fb8c6a86daf64b0e6ffad829547fe8633d71ba28",
-    "size": 8071009,
-    "commit": "f73b2f9",
-    "built": "2026-12-18T05:56:06.156Z",
-    "src": "store-apps",
-    "icon": "moonlink-dev.svg",
-    "store": true
-  },
-  "labelcam-dev": {
-    "label": "LabelCam Dev",
-    "code": 20,
-    "file": "labelcam-dev.apk",
-    "sha256": "eec48a69c8a5728b5aebf81f5274bdb5872217937dc1f749244e1412c47fc018",
-    "size": 20375877,
-    "commit": "f73b2f9",
-    "built": "2026-12-18T05:57:10.079Z",
-    "src": "store-apps",
-    "icon": "labelcam-dev.svg",
-    "store": true
-  },
   "stocks-dev": {
     "label": "Stocks Dev",
     "code": 5,
