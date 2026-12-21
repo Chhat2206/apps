@@ -203,5 +203,15 @@
     "commit": "9b16673",
     "built": "2026-12-20T10:48:15.008Z",
     "src": "c1ade0b097d403ddc6775c525f8b2acf8dc9988ac8fe7dfc4cb6f1c1a3257b79"
+  },
+  "tracker": {
+    "label": "Tracker",
+    "code": 1,
+    "file": "tracker.apk",
+    "sha256": "fe165650c48d8ed4765c345e95885ddeb352977ed2e660a528a53e4ae7b41cfa",
+    "size": 574495,
+    "commit": "aac48c0",
+    "built": "2026-12-21T12:01:52.027Z",
+    "src": "83f07b2d6a8b0d783a685ac3e3afd74d1cf68dd3570b506371ee7f7867dcc0ff"
   }
 }
