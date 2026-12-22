@@ -68,16 +68,6 @@
     "built": "2026-12-12T04:20:30.435Z",
     "src": "1216b314651729713cb68efa49b421428d32538f4041edcdf6d28fb840126cbc"
   },
-  "packing": {
-    "label": "Vacation",
-    "code": 149,
-    "file": "packing.apk",
-    "sha256": "d33399c2d297b419473bb4de880e6e92b9b50b5d7a13f6f7fb04791f9a0d4aa4",
-    "size": 1002684,
-    "commit": "aad992d",
-    "built": "2026-12-18T15:01:46.650Z",
-    "src": "86a289785a86ea6d6c7a5e3b26d1e982d69a2596cc2ddf16a9951142fde1e523"
-  },
   "control": {
     "label": "Control",
     "code": 80,
