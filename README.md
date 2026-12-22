@@ -15,7 +15,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 37 | 2026-12-14 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 196 | 2026-11-27 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
-| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 59 | 2026-12-22 |
+| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 60 | 2026-12-22 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 22 | 2026-12-20 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 5 | 2026-12-18 |
 | [Thai by Ear](https://chhat2206.github.io/apps/thai.apk) | 14 | 2026-12-20 |
