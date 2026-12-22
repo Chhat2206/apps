@@ -150,13 +150,13 @@
   },
   "reddit": {
     "label": "Reddit Snoo",
-    "code": 58,
+    "code": 59,
     "file": "reddit.apk",
-    "sha256": "ac3e75234740e0007af046b420c29443c8ff0c84b30a2fae8418f71acd242565",
-    "size": 359851,
-    "commit": "ac3ecc9",
-    "built": "2026-12-20T10:59:05.187Z",
-    "src": "5481cb9a17e7626c3af333e122355b2c51fde297e44a5791daa4999c5997e8a4"
+    "sha256": "a330764d3d7427a5e2ac269bec41af1b4cf6c0edc2b7bc39a9b29fc210316108",
+    "size": 362183,
+    "commit": "a6a5dfd",
+    "built": "2026-12-22T08:50:15.467Z",
+    "src": "a3654b7dccdb4358c94608c15f07ab7ab08ca72d2f60576d1c2c69492d3836bf"
   },
   "vacation-dev": {
     "label": "Vacation Dev",
