@@ -70,13 +70,13 @@
   },
   "control": {
     "label": "Control",
-    "code": 80,
+    "code": 81,
     "file": "control.apk",
-    "sha256": "07accf4cc205d657064c89b4b0dbdad48f35ce31e1ac6802dd977cb4bec7adf1",
-    "size": 195454,
-    "commit": "830191d",
-    "built": "2026-12-21T08:19:45.524Z",
-    "src": "112ba972e67b992f64b292e924bc4a9e7258544b71f6231d42fa9b0517e23d48"
+    "sha256": "41c6524c4b4edbee830d4d24c7900bc5240632ad09ad9a32d4d8c819ab68be9d",
+    "size": 195634,
+    "commit": "7455fae",
+    "built": "2026-12-22T09:27:58.604Z",
+    "src": "d2ae37fd0f763fb4e145101d4ced520573cc9754af477df9c5790c09074da548"
   },
   "deal": {
     "label": "Better Deal",
