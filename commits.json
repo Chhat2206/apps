@@ -1,90 +1,84 @@
 {
- "total": 3320,
- "week": 270,
+ "total": 3322,
+ "week": 272,
  "since": "2026-08-19",
  "last": "2026-12-22",
- "head": "a6a5dfd",
+ "head": "7455fae",
  "apps": [
   {
    "name": "Stocks",
    "version": 501,
-   "share": 0.15090361445783132,
+   "share": 0.15081276339554486,
    "last": "2026-12-20"
   },
   {
    "name": "Games",
    "version": 374,
-   "share": 0.11265060240963855,
+   "share": 0.11258278145695365,
    "last": "2026-12-18"
   },
   {
    "name": "Worktracker",
    "version": 364,
-   "share": 0.10963855421686747,
+   "share": 0.10957254665863937,
    "last": "2026-12-21"
   },
   {
    "name": "Papa",
    "version": 201,
-   "share": 0.0605421686746988,
+   "share": 0.060505719446116796,
    "last": "2026-11-27"
   },
   {
-   "name": "Vacation",
-   "version": 180,
-   "share": 0.05421686746987952,
-   "last": "2026-12-18"
-  },
-  {
    "name": "Control",
-   "version": 142,
-   "share": 0.0427710843373494,
+   "version": 143,
+   "share": 0.04304635761589404,
    "last": "2026-12-22"
   },
   {
    "name": "Papa's Collection",
    "version": 138,
-   "share": 0.04156626506024096,
+   "share": 0.041541240216736906,
    "last": "2026-11-27"
   },
   {
    "name": "Better Deal",
    "version": 104,
-   "share": 0.03132530120481928,
+   "share": 0.031306441902468396,
    "last": "2026-12-21"
   },
   {
    "name": "Ad Block",
-   "version": 84,
-   "share": 0.02530120481927711,
-   "last": "2026-12-21"
+   "version": 85,
+   "share": 0.025586995785671283,
+   "last": "2026-12-22"
   },
   {
    "name": "Work Tracker phone",
    "version": 39,
-   "share": 0.011746987951807229,
+   "share": 0.011739915713425647,
    "last": "2026-12-17"
   },
   {
    "name": "Hub on the phone",
    "version": 38,
-   "share": 0.01144578313253012,
+   "share": 0.011438892233594221,
    "last": "2026-11-25"
   },
   {
    "name": "Mumma",
    "version": 33,
-   "share": 0.009939759036144578,
+   "share": 0.009933774834437087,
    "last": "2026-12-14"
   },
   {
    "name": "Birthdays",
    "version": 14,
-   "share": 0.004216867469879518,
+   "share": 0.004214328717639976,
    "last": "2026-11-29"
   }
  ],
- "built": "2026-12-22T08:54:18.411Z",
+ "built": "2026-12-22T09:24:27.193Z",
  "play": {
   "total": 472,
   "week": 136,
