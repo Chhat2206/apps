@@ -184,16 +184,6 @@
     "icon": "dishmap-dev.svg",
     "store": true
   },
-  "thai": {
-    "label": "Thai by Ear",
-    "code": 14,
-    "file": "thai.apk",
-    "sha256": "519efc47f16b161a3f48882447f5bb866f6c66de84921999691d4d4848d99f88",
-    "size": 1395730,
-    "commit": "9b16673",
-    "built": "2026-12-20T10:48:15.008Z",
-    "src": "c1ade0b097d403ddc6775c525f8b2acf8dc9988ac8fe7dfc4cb6f1c1a3257b79"
-  },
   "tracker": {
     "label": "Tracker",
     "code": 4,

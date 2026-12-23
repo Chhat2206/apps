@@ -18,7 +18,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 60 | 2026-12-22 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 22 | 2026-12-20 |
 | [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 5 | 2026-12-18 |
-| [Thai by Ear](https://chhat2206.github.io/apps/thai.apk) | 14 | 2026-12-20 |
 | [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 4 | 2026-12-23 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 22 | 2026-12-21 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
