@@ -184,13 +184,13 @@
   },
   "enough": {
     "label": "Enough",
-    "code": 4,
+    "code": 5,
     "file": "enough.apk",
-    "sha256": "bad19be914c930df8f18a14b074f20f97c49a36a5ee9216b7d73dbbb47f02003",
-    "size": 509300,
-    "commit": "e14bf33",
-    "built": "2026-12-23T11:19:20.725Z",
-    "src": "c772147b9a0a3df2a2ca85fc3eca69909606c2330b402ea2b3a54488824ecc00"
+    "sha256": "ef58e4a4a471c0560eaa4876d22201bad58c1da0fee60f8e7ce6ec9940b13d31",
+    "size": 543962,
+    "commit": "b313a12",
+    "built": "2026-12-23T14:55:34.095Z",
+    "src": "2498db233beac20552e6c975e8771b72eb989fd908cdf00c01e1d7c1672fe63f"
   },
   "daysquare-dev": {
     "label": "Patchwork Dev",
