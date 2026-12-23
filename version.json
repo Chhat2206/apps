@@ -181,5 +181,15 @@
     "commit": "b794106",
     "built": "2026-12-23T03:58:51.044Z",
     "src": "47d45da21bd977916e5e193623774a12c50fcf515cbbad8cb1e68b6e516a927d"
+  },
+  "enough": {
+    "label": "Enough",
+    "code": 1,
+    "file": "enough.apk",
+    "sha256": "3ed6466e8256193fa33e423d820327ef9f1f9be903b76cf22900519cf6d87c0c",
+    "size": 577526,
+    "commit": "04d2ab2",
+    "built": "2026-12-23T05:05:28.610Z",
+    "src": "37aa3c2ed14461e0ac56935c635d19726cf83c554469a2f2ea7ede25831ff73f"
   }
 }
