@@ -191,5 +191,17 @@
     "commit": "04d2ab2",
     "built": "2026-12-23T05:05:28.610Z",
     "src": "37aa3c2ed14461e0ac56935c635d19726cf83c554469a2f2ea7ede25831ff73f"
+  },
+  "daysquare-dev": {
+    "label": "Daysquare Dev",
+    "code": 1,
+    "file": "daysquare-dev.apk",
+    "sha256": "7824f81445e4fc086661e92b6836eed03748d034baa496ae48e5b84f36fcb27c",
+    "size": 18667983,
+    "commit": "b423bda",
+    "built": "2026-12-23T05:21:22.303Z",
+    "src": "store-apps",
+    "icon": "daysquare-dev.svg",
+    "store": true
   }
 }
