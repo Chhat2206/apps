@@ -196,12 +196,12 @@
   },
   "tracker": {
     "label": "Tracker",
-    "code": 3,
+    "code": 4,
     "file": "tracker.apk",
-    "sha256": "0362f54186a8a3c1989caed1b202f4284412d4122c1db15244ad02fb9a2678a3",
-    "size": 1308666,
-    "commit": "bf08bb2",
-    "built": "2026-12-22T20:27:58.569Z",
-    "src": "82c2ed633a4a75a70a52607eeaa2518bc528b3b49d3ca5c634faa0f64b0c74ae"
+    "sha256": "537e62d849320fd4baa6a58ae89d6eb6bbeeae3ebaed5167f1d54b9442158b85",
+    "size": 1309350,
+    "commit": "b794106",
+    "built": "2026-12-23T03:58:51.044Z",
+    "src": "47d45da21bd977916e5e193623774a12c50fcf515cbbad8cb1e68b6e516a927d"
   }
 }
