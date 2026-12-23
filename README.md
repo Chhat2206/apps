@@ -9,7 +9,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 30 | 2026-11-29 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 81 | 2026-12-22 |
 | [Credit Card](https://chhat2206.github.io/apps/groceries.apk) | 2 | 2026-09-29 |
-| [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 5 | 2026-12-09 |
+| [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 6 | 2026-12-23 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 422 | 2026-12-20 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 37 | 2026-12-14 |
@@ -17,9 +17,9 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 60 | 2026-12-22 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 22 | 2026-12-20 |
-| [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 5 | 2026-12-18 |
+| [Stocks Dev](https://chhat2206.github.io/apps/stocks-dev.apk) | 6 | 2026-12-23 |
 | [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 4 | 2026-12-23 |
-| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 22 | 2026-12-21 |
+| [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 23 | 2026-12-23 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 57 | 2026-12-20 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 80 | 2026-12-17 |
