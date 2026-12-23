@@ -193,13 +193,13 @@
     "src": "f87c53589823fd0a8b19a58e117aa8ba203bc2129c43e54af21dff2558de25ca"
   },
   "daysquare-dev": {
-    "label": "Daysquare Dev",
-    "code": 2,
+    "label": "Patchwork Dev",
+    "code": 3,
     "file": "daysquare-dev.apk",
-    "sha256": "0a8a27b38b5437bf151b88f0064cb1a033d48f1eff03da5374da26b224575cef",
-    "size": 18668043,
-    "commit": "9659002",
-    "built": "2026-12-23T05:35:05.131Z",
+    "sha256": "93edb59e52e8e41cdf45b9337e1b011e06a6cca3a6abbe1ee865b132ea918507",
+    "size": 18668051,
+    "commit": "f533408",
+    "built": "2026-12-23T06:50:49.437Z",
     "src": "store-apps",
     "icon": "daysquare-dev.svg",
     "store": true
