@@ -215,5 +215,17 @@
     "src": "store-apps",
     "icon": "cards-dev.svg",
     "store": true
+  },
+  "moonlink-dev": {
+    "label": "Moonlink Dev",
+    "code": 31,
+    "file": "moonlink-dev.apk",
+    "sha256": "be80425e76565fe9ec147eca30756746ee60ce614494c20e835457e13bb775bc",
+    "size": 8077548,
+    "commit": "fda6c07",
+    "built": "2026-12-24T18:47:59.767Z",
+    "src": "store-apps",
+    "icon": "moonlink-dev.svg",
+    "store": true
   }
 }
