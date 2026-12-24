@@ -193,7 +193,7 @@
     "src": "5599a108815893009e1be454414bd249b2ea46bf34cd147c5f1ea5357fab6848"
   },
   "daysquare-dev": {
-    "label": "Patchwork Dev",
+    "label": "Habit Widget Dev",
     "code": 3,
     "file": "daysquare-dev.apk",
     "sha256": "93edb59e52e8e41cdf45b9337e1b011e06a6cca3a6abbe1ee865b132ea918507",
@@ -202,6 +202,18 @@
     "built": "2026-12-23T06:50:49.437Z",
     "src": "store-apps",
     "icon": "daysquare-dev.svg",
+    "store": true
+  },
+  "cards-dev": {
+    "label": "CardTally Dev",
+    "code": 54,
+    "file": "cards-dev.apk",
+    "sha256": "0f9227b3f060be3a510feed8109f1c7361bdb470e66cf110059c290661a02902",
+    "size": 87077026,
+    "commit": "5fc721c",
+    "built": "2026-12-24T09:27:48.215Z",
+    "src": "store-apps",
+    "icon": "cards-dev.svg",
     "store": true
   }
 }
