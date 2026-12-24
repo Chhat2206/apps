@@ -12,7 +12,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Credit Card](https://chhat2206.github.io/apps/groceries.apk) | 2 | 2026-09-29 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 6 | 2026-12-23 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 11 | 2026-12-24 |
-| [Habit Widget Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 3 | 2026-12-23 |
+| [Habit Widget Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 4 | 2026-12-24 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 60 | 2026-11-27 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 422 | 2026-12-20 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 37 | 2026-12-14 |
