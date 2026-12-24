@@ -1,84 +1,84 @@
 {
- "total": 3400,
- "week": 252,
+ "total": 3407,
+ "week": 259,
  "since": "2026-08-19",
  "last": "2026-12-24",
- "head": "42e52be",
+ "head": "5bb330a",
  "apps": [
   {
    "name": "Stocks",
    "version": 502,
-   "share": 0.1476470588235294,
+   "share": 0.1473437041385383,
    "last": "2026-12-23"
   },
   {
    "name": "Games",
    "version": 374,
-   "share": 0.11,
+   "share": 0.10977399471675961,
    "last": "2026-12-18"
   },
   {
    "name": "Worktracker",
    "version": 365,
-   "share": 0.10735294117647058,
+   "share": 0.1071323745230408,
    "last": "2026-12-23"
   },
   {
    "name": "Papa",
    "version": 201,
-   "share": 0.05911764705882353,
+   "share": 0.05899618432638685,
    "last": "2026-11-27"
   },
   {
    "name": "Control",
    "version": 150,
-   "share": 0.04411764705882353,
+   "share": 0.0440270032286469,
    "last": "2026-12-23"
   },
   {
    "name": "Papa's Collection",
    "version": 138,
-   "share": 0.04058823529411765,
+   "share": 0.04050484297035515,
    "last": "2026-11-27"
   },
   {
    "name": "Better Deal",
    "version": 104,
-   "share": 0.03058823529411765,
+   "share": 0.030525388905195187,
    "last": "2026-12-21"
   },
   {
    "name": "Ad Block",
    "version": 86,
-   "share": 0.025294117647058825,
+   "share": 0.025242148517757558,
    "last": "2026-12-23"
   },
   {
    "name": "Work Tracker phone",
    "version": 39,
-   "share": 0.011470588235294118,
+   "share": 0.011447020839448195,
    "last": "2026-12-17"
   },
   {
    "name": "Hub on the phone",
    "version": 38,
-   "share": 0.011176470588235295,
+   "share": 0.011153507484590548,
    "last": "2026-11-25"
   },
   {
    "name": "Mumma",
    "version": 33,
-   "share": 0.009705882352941177,
+   "share": 0.00968594071030232,
    "last": "2026-12-14"
   },
   {
    "name": "Birthdays",
    "version": 14,
-   "share": 0.00411764705882353,
+   "share": 0.004109186968007044,
    "last": "2026-11-29"
   }
  ],
- "built": "2026-12-24T07:01:04.400Z",
+ "built": "2026-12-24T07:11:04.749Z",
  "play": {
   "total": 563,
   "week": 176,
