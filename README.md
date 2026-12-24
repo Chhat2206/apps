@@ -19,7 +19,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Patchwork Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 3 | 2026-12-23 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 60 | 2026-12-22 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 22 | 2026-12-20 |
-| [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 10 | 2026-12-23 |
+| [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 11 | 2026-12-24 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 23 | 2026-12-23 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 41 | 2026-11-27 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 57 | 2026-12-20 |
