@@ -194,12 +194,12 @@
   },
   "daysquare-dev": {
     "label": "Habit Widget Dev",
-    "code": 7,
+    "code": 8,
     "file": "daysquare-dev.apk",
-    "sha256": "d253a68fb4457c4d7cc58ce53398ad1bb29cfd91094d6a693b853ae3c9bfe171",
-    "size": 9765598,
-    "commit": "3ac818d",
-    "built": "2026-12-25T15:24:41.675Z",
+    "sha256": "57a53f6735d7642ca2ebc78f10043e7f4264fb7992b75ebcf1c5bc0e20c67ad9",
+    "size": 9783478,
+    "commit": "3ca9072",
+    "built": "2026-12-25T20:34:45.374Z",
     "src": "store-apps",
     "icon": "daysquare-dev.svg",
     "store": true
