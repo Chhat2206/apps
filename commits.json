@@ -78,60 +78,60 @@
    "last": "2026-11-29"
   }
  ],
- "built": "2026-12-25T07:04:24.273Z",
+ "built": "2026-12-25T07:14:28.554Z",
  "play": {
-  "total": 640,
-  "week": 211,
+  "total": 641,
+  "week": 212,
   "since": "2026-11-21",
   "last": "2026-12-25",
-  "head": "290f5c1",
+  "head": "3e97a88",
   "apps": [
    {
     "name": "CardTally",
     "version": 126,
-    "share": 0.196875,
+    "share": 0.19656786271450857,
     "last": "2026-12-23"
    },
    {
     "name": "SayThai",
     "version": 122,
-    "share": 0.190625,
+    "share": 0.19032761310452417,
     "last": "2026-12-25"
    },
    {
     "name": "Moonlink",
     "version": 118,
-    "share": 0.184375,
+    "share": 0.18408736349453977,
     "last": "2026-12-25"
    },
    {
     "name": "LabelCam",
     "version": 107,
-    "share": 0.1671875,
+    "share": 0.1669266770670827,
     "last": "2026-12-22"
    },
    {
     "name": "OnePane",
     "version": 92,
-    "share": 0.14375,
+    "share": 0.1435257410296412,
     "last": "2026-12-25"
    },
    {
     "name": "Kilopack",
     "version": 59,
-    "share": 0.0921875,
+    "share": 0.09204368174726989,
     "last": "2026-12-23"
    },
    {
     "name": "Stocks",
     "version": 15,
-    "share": 0.0234375,
+    "share": 0.0234009360374415,
     "last": "2026-12-23"
    },
    {
     "name": "Dishmap",
     "version": 9,
-    "share": 0.0140625,
+    "share": 0.014040561622464899,
     "last": "2026-12-23"
    }
   ]
