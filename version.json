@@ -120,13 +120,13 @@
   },
   "weight": {
     "label": "Weight",
-    "code": 57,
+    "code": 58,
     "file": "weight.apk",
-    "sha256": "c411432afa6e03b2532b161efe33007c772c134e2961ec05341c621d6a7022f9",
-    "size": 784520,
-    "commit": "4dbc0a0",
-    "built": "2026-12-20T05:48:07.436Z",
-    "src": "81c9af2e84a315adaf352e486c95314488b31ff5707b5d07ab93b3bf9ff80c26"
+    "sha256": "9417242a08219c84da652a19ba5892799096e24ff1514098aa1cb9414a8a6e8f",
+    "size": 787316,
+    "commit": "eaa275c",
+    "built": "2026-12-25T16:16:15.411Z",
+    "src": "7a193950aa65ee74a0d7584df270338c802d13898528e581f2f6281922149fc1"
   },
   "restaurants": {
     "label": "Restaurants",
