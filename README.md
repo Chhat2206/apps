@@ -12,7 +12,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 8 | 2026-12-26 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 20 | 2026-12-26 |
 | [Habit Widget Beta](https://chhat2206.github.io/apps/daysquare-dev.apk) | 12 | 2026-12-26 |
-| [Habit Widget Dev](https://chhat2206.github.io/apps/tracker.apk) | 25 | 2026-12-26 |
+| [Habit Widget Dev](https://chhat2206.github.io/apps/tracker.apk) | 26 | 2026-12-26 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
 | [Kilopack Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 25 | 2026-12-26 |
 | [Learn Thai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 17 | 2026-12-26 |

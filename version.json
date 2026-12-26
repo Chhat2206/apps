@@ -166,13 +166,13 @@
   },
   "tracker": {
     "label": "Habit Widget Dev",
-    "code": 25,
+    "code": 26,
     "file": "tracker.apk",
-    "sha256": "5dc6c65eb238fccf003d866a149ccbcc0bfde412e528f2e6a48b982702971393",
-    "size": 1762410,
-    "commit": "5991b11",
-    "built": "2026-12-26T17:36:47.305Z",
-    "src": "c0efbdd517a8b58ff20f775e985e22020a598f7c87ab5d50e7791c51a4164aa1"
+    "sha256": "e20ef52aae64e89448d61fca09cb16f0dfb7f837a9ea999976712b356852b7f3",
+    "size": 1770230,
+    "commit": "3b0d63e",
+    "built": "2026-12-26T21:54:38.111Z",
+    "src": "536e841203664a435bdfebeb2b7918955a915b0ecd216b171a9bad0510df195d"
   },
   "enough": {
     "label": "Enough",
