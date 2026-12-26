@@ -186,16 +186,16 @@
   },
   "daysquare-dev": {
     "label": "Habit Widget Beta",
-    "code": 8,
+    "code": 9,
     "file": "daysquare-dev.apk",
-    "sha256": "57a53f6735d7642ca2ebc78f10043e7f4264fb7992b75ebcf1c5bc0e20c67ad9",
-    "size": 9783478,
-    "commit": "3ca9072",
-    "built": "2026-12-25T20:34:45.374Z",
+    "sha256": "6ffcceaaa20e007451b17face7ec6972e29bdde16e37453315d6034328117bb7",
+    "size": 9823217,
+    "commit": "70f1b93",
+    "built": "2026-12-26T18:06:14.370Z",
     "src": "store-apps",
     "icon": "daysquare-dev.svg",
-    "store": true,
-    "play": "com.chhat.store.tracker"
+    "play": "com.chhat.store.tracker",
+    "store": true
   },
   "cards-dev": {
     "label": "Card Tracker Dev",
