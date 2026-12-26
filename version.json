@@ -140,7 +140,7 @@
     "src": "6beb95096d4a71f1801485d98ea726bb48eae48894edc81362287941f207b8cb"
   },
   "vacation-dev": {
-    "label": "Vacation Dev",
+    "label": "Kilopack Dev",
     "code": 23,
     "file": "vacation-dev.apk",
     "sha256": "2560c12de9da886256ac07c6ad22156f1f4e42fee573d1a44281347db1bf92c5",
@@ -212,19 +212,19 @@
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
-    "code": 37,
+    "code": 38,
     "file": "moonlink-dev.apk",
-    "sha256": "660e128a66ad9087306365bfdb22ca364a1daf23757aea0c50d704dd0db7aa55",
-    "size": 8208419,
-    "commit": "a2d066d",
-    "built": "2026-12-26T12:34:41.004Z",
+    "sha256": "fe8119b569075b905edb87c83359b6dec87ece8549fbb959b369b8b6aaa41f4e",
+    "size": 8214635,
+    "commit": "fbc199f",
+    "built": "2026-12-26T16:31:46.753Z",
     "src": "store-apps",
     "icon": "moonlink-dev.svg",
-    "store": true,
-    "play": "com.chhat.store.clock"
+    "play": "com.chhat.store.clock",
+    "store": true
   },
   "saythai-dev": {
-    "label": "Zero to Thai Dev",
+    "label": "Learn Thai Dev",
     "code": 11,
     "file": "saythai-dev.apk",
     "sha256": "9979cf28d70b244329630b84c8e1ab9b0120311ac3671012525c338f3f77ea51",
