@@ -9,7 +9,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 31 | 2026-12-26 |
 | [CardTally Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 55 | 2026-12-25 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 84 | 2026-12-25 |
-| [Credit Card](https://chhat2206.github.io/apps/groceries.apk) | 2 | 2026-09-29 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 6 | 2026-12-23 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 17 | 2026-12-26 |
 | [Habit Widget Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 8 | 2026-12-25 |
