@@ -50,13 +50,13 @@
   },
   "hub": {
     "label": "Hub",
-    "code": 60,
+    "code": 61,
     "file": "hub.apk",
-    "sha256": "be976582bcc767502ada76825fc34fe1ad08973f0c4adf7f2bc94578138d0cc3",
-    "size": 129316,
-    "commit": "1001174",
-    "built": "2026-11-27T05:59:37.955Z",
-    "src": "37c959d18e5a0c2fbf0fffe815a305d7fa41b516d9007bde6b7ee1cb1e84f7dc"
+    "sha256": "7ba48b0c56ee22b3204191085ed4a69b20ff7eb44a735581c2fb944b4c8503bf",
+    "size": 130508,
+    "commit": "c786406",
+    "built": "2026-12-26T07:58:33.248Z",
+    "src": "0fac3aae4114aec2c68be68551a03e03b9aceefadb5a2b4755366579e749cb8a"
   },
   "adblock": {
     "label": "Ad Block",
