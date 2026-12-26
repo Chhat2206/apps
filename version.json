@@ -225,15 +225,15 @@
   },
   "saythai-dev": {
     "label": "Learn Thai Dev",
-    "code": 11,
+    "code": 12,
     "file": "saythai-dev.apk",
-    "sha256": "9979cf28d70b244329630b84c8e1ab9b0120311ac3671012525c338f3f77ea51",
-    "size": 81357982,
-    "commit": "38445c9",
-    "built": "2026-12-26T07:07:33.165Z",
+    "sha256": "79cbc0ad3c86dd1f67a919dc4c130bdac5c844e7da6e5d3ab716371c495d92c3",
+    "size": 81408133,
+    "commit": "de835f8",
+    "built": "2026-12-26T16:33:27.421Z",
     "src": "store-apps",
     "icon": "saythai-dev.svg",
-    "store": true,
-    "play": "com.chhat.store.translate"
+    "play": "com.chhat.store.translate",
+    "store": true
   }
 }
