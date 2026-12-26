@@ -130,13 +130,13 @@
   },
   "restaurants": {
     "label": "Restaurants",
-    "code": 22,
+    "code": 23,
     "file": "restaurants.apk",
-    "sha256": "19497f3c8eaac35df1644388a03b11b9b86c8655ee5e5bdfc132bfbccaff5fb8",
-    "size": 435112,
-    "commit": "16f8c01",
-    "built": "2026-12-20T11:49:19.125Z",
-    "src": "96210102601b3e1d4ae67ffc3909bbf43edcd32bf05b46f14777e72bd456ab04"
+    "sha256": "90e7968fcc04c00d2354701e2ccab0faaba30bb67436d8e2957d3cf83fafb091",
+    "size": 431704,
+    "commit": "485ddc5",
+    "built": "2026-12-26T12:58:18.036Z",
+    "src": "93fef9332f2fcedbd799be63475fd91c0e6cd52a5321b549b8baad0e04a5b4fd"
   },
   "reddit": {
     "label": "Reddit Snoo",
