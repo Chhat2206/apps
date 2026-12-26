@@ -165,14 +165,14 @@
     "store": true
   },
   "tracker": {
-    "label": "Tracker",
-    "code": 24,
+    "label": "Habit Widget Dev",
+    "code": 25,
     "file": "tracker.apk",
-    "sha256": "29f69928b1355513136bf5537eb71258e67c3864361bdadf6b394f6b2579215f",
-    "size": 1759762,
-    "commit": "4813652",
-    "built": "2026-12-26T17:26:19.683Z",
-    "src": "d5940464b3ef62a15a8df7b10d40074e138a146133ccafe54bd68e649cfb80df"
+    "sha256": "5dc6c65eb238fccf003d866a149ccbcc0bfde412e528f2e6a48b982702971393",
+    "size": 1762410,
+    "commit": "5991b11",
+    "built": "2026-12-26T17:36:47.305Z",
+    "src": "c0efbdd517a8b58ff20f775e985e22020a598f7c87ab5d50e7791c51a4164aa1"
   },
   "enough": {
     "label": "Enough",
@@ -185,7 +185,7 @@
     "src": "2cfe8cf685be333ed46d470daa14b446add45a43a55ec3c9e1f3cb59c702def3"
   },
   "daysquare-dev": {
-    "label": "Habit Widget Dev",
+    "label": "Habit Widget Beta",
     "code": 8,
     "file": "daysquare-dev.apk",
     "sha256": "57a53f6735d7642ca2ebc78f10043e7f4264fb7992b75ebcf1c5bc0e20c67ad9",

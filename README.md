@@ -11,7 +11,8 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Control](https://chhat2206.github.io/apps/control.apk) | 85 | 2026-12-26 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 6 | 2026-12-23 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 18 | 2026-12-26 |
-| [Habit Widget Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 8 | 2026-12-25 |
+| [Habit Widget Beta](https://chhat2206.github.io/apps/daysquare-dev.apk) | 8 | 2026-12-25 |
+| [Habit Widget Dev](https://chhat2206.github.io/apps/tracker.apk) | 25 | 2026-12-26 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
 | [Kilopack Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 23 | 2026-12-23 |
 | [Learn Thai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 13 | 2026-12-26 |
@@ -22,7 +23,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 63 | 2026-12-26 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
-| [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 24 | 2026-12-26 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 59 | 2026-12-26 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 81 | 2026-12-26 |
