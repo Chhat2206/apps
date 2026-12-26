@@ -154,12 +154,12 @@
   },
   "dishmap-dev": {
     "label": "Dishmap Dev",
-    "code": 6,
+    "code": 7,
     "file": "dishmap-dev.apk",
-    "sha256": "e16272050634efd2c9f24489a44a63b70ed61491c7a8ede676644dd76a41bb0c",
-    "size": 8070096,
-    "commit": "83b4859",
-    "built": "2026-12-23T04:31:23.282Z",
+    "sha256": "fd0f935c6fb4ea4343f18b87f155f5925f6e5c47eec26a517a2a26230158e9dd",
+    "size": 8120061,
+    "commit": "30923eb",
+    "built": "2026-12-26T18:21:19.530Z",
     "src": "store-apps",
     "icon": "dishmap-dev.svg",
     "store": true
