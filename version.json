@@ -90,13 +90,13 @@
   },
   "birthdays": {
     "label": "Birthdays",
-    "code": 30,
+    "code": 31,
     "file": "birthdays.apk",
-    "sha256": "ffcda068c95b896c1be198dfd73f3d6e39e139213aac634e9800def683788a31",
-    "size": 256906,
-    "commit": "51a2492",
-    "built": "2026-11-29T14:06:00.527Z",
-    "src": "0a6035f19fae764550feb6e85b54e3a4c1284a1451bf54ef4b6530857feda563"
+    "sha256": "35f269c82c9e80e8bfea4a917b8b95b3aed2f316123a25344a695d7af6c03500",
+    "size": 258262,
+    "commit": "ca76bb7",
+    "built": "2026-12-26T12:16:50.676Z",
+    "src": "d76810ade1f6fc8b56c50e00d95e57cb7b4dc4ee201e69954f96b29063d45a2b"
   },
   "warranty": {
     "label": "Warranty",
