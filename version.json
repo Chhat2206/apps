@@ -100,13 +100,13 @@
   },
   "warranty": {
     "label": "Warranty",
-    "code": 41,
+    "code": 42,
     "file": "warranty.apk",
-    "sha256": "5f22ef9fd00550da55fdc19bb87d75f5b7b17cdb80a1983e1e74cc45f2559882",
-    "size": 211437,
-    "commit": "1001174",
-    "built": "2026-11-27T06:48:39.476Z",
-    "src": "cd0a21e7f3b2d6561eedf701af0391f8fc2642dbe623a3390f7345e9ba2c59e5"
+    "sha256": "5790d92b8ce50b731a69eb0842d084dd261ee5e3fe5e23a1ec8708b16bf70515",
+    "size": 212689,
+    "commit": "9ee6de7",
+    "built": "2026-12-26T12:49:11.311Z",
+    "src": "e2b13c8cc8dd9443faa555c3ea9ef98a4ad25e76fa02bc43a7486de193fbe687"
   },
   "mumma": {
     "label": "Mumma",
