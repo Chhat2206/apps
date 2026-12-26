@@ -15,7 +15,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Habit Widget Dev](https://chhat2206.github.io/apps/daysquare-dev.apk) | 8 | 2026-12-25 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 427 | 2026-12-26 |
-| [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 36 | 2026-12-26 |
+| [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 37 | 2026-12-26 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 38 | 2026-12-26 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 198 | 2026-12-26 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
