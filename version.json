@@ -61,13 +61,13 @@
   },
   "control": {
     "label": "Control",
-    "code": 84,
+    "code": 85,
     "file": "control.apk",
-    "sha256": "85a8f6bf88e18ef2ff6e202812a428681acb91d5c24acf0342888faeedd19e1e",
-    "size": 196554,
-    "commit": "fac95d5",
-    "built": "2026-12-25T09:02:29.345Z",
-    "src": "fa862a0b4c2068546138da5b0eef171b2b84c0e13f4cf7a66ae4a77ff973ca5a"
+    "sha256": "627b0134ceba7f5a1a4aa70cbef7bfc9aaee6af8a4f3b9ec2d3a003a111335b5",
+    "size": 189194,
+    "commit": "772b4b6",
+    "built": "2026-12-26T16:52:23.124Z",
+    "src": "4ee52a37ff82de21312a22f55a49a7275a6010a04ba38ad7bb2af8633c95cbb4"
   },
   "deal": {
     "label": "Better Deal",
@@ -198,7 +198,7 @@
     "play": "com.chhat.store.tracker"
   },
   "cards-dev": {
-    "label": "Card Tracker Dev",
+    "label": "CardTally Dev",
     "code": 56,
     "file": "cards-dev.apk",
     "sha256": "d5df06320dc1cdefca727095317061593fb199fad6056ba29d79a4cb834f139d",
