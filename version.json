@@ -176,13 +176,13 @@
   },
   "enough": {
     "label": "Enough",
-    "code": 18,
+    "code": 19,
     "file": "enough.apk",
-    "sha256": "8ef6ec228449948d52f96904cabf149b29ce38478a47dbd66a4a0f7f9115b928",
-    "size": 676927,
-    "commit": "eda19cf",
-    "built": "2026-12-26T16:28:29.190Z",
-    "src": "2cfe8cf685be333ed46d470daa14b446add45a43a55ec3c9e1f3cb59c702def3"
+    "sha256": "262145d620cb1c7afa3c94d76509eb8110ade20903eeb0fdca466c4b95652ea0",
+    "size": 580339,
+    "commit": "4ffe323",
+    "built": "2026-12-26T18:31:14.597Z",
+    "src": "63e5812769c1247e4758bc554318231d3befa2043bdbbf8124924b52edca5203"
   },
   "daysquare-dev": {
     "label": "Habit Widget Beta",
