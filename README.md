@@ -8,7 +8,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 84 | 2026-12-21 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 31 | 2026-12-26 |
 | [Card Tracker Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 56 | 2026-12-26 |
-| [Control](https://chhat2206.github.io/apps/control.apk) | 85 | 2026-12-26 |
+| [Control](https://chhat2206.github.io/apps/control.apk) | 86 | 2026-12-26 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 6 | 2026-12-23 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 18 | 2026-12-26 |
 | [Habit Widget Beta](https://chhat2206.github.io/apps/daysquare-dev.apk) | 8 | 2026-12-25 |
