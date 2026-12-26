@@ -7,7 +7,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 74 | 2026-12-12 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 84 | 2026-12-21 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 31 | 2026-12-26 |
-| [Card Tracker Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 56 | 2026-12-26 |
+| [Card Tracker Dev](https://chhat2206.github.io/apps/cards-dev.apk) | 57 | 2026-12-26 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 86 | 2026-12-26 |
 | [Dishmap Dev](https://chhat2206.github.io/apps/dishmap-dev.apk) | 7 | 2026-12-26 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 18 | 2026-12-26 |
