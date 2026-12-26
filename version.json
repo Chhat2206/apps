@@ -149,7 +149,8 @@
     "built": "2026-12-23T04:31:03.797Z",
     "src": "store-apps",
     "icon": "vacation-dev.svg",
-    "store": true
+    "store": true,
+    "play": "com.chhat.store.vacation"
   },
   "dishmap-dev": {
     "label": "Dishmap Dev",
@@ -175,13 +176,13 @@
   },
   "enough": {
     "label": "Enough",
-    "code": 17,
+    "code": 18,
     "file": "enough.apk",
-    "sha256": "9de749dda346facd3c79be39b160839e41086b58b5282d71692446948770fc2d",
-    "size": 584042,
-    "commit": "ca76bb7",
-    "built": "2026-12-26T11:53:22.308Z",
-    "src": "970ce6645796f88645503f86bc273e1917bea2daa2cf514e34b7124996e66810"
+    "sha256": "8ef6ec228449948d52f96904cabf149b29ce38478a47dbd66a4a0f7f9115b928",
+    "size": 676927,
+    "commit": "eda19cf",
+    "built": "2026-12-26T16:28:29.190Z",
+    "src": "2cfe8cf685be333ed46d470daa14b446add45a43a55ec3c9e1f3cb59c702def3"
   },
   "daysquare-dev": {
     "label": "Habit Widget Dev",
@@ -193,7 +194,8 @@
     "built": "2026-12-25T20:34:45.374Z",
     "src": "store-apps",
     "icon": "daysquare-dev.svg",
-    "store": true
+    "store": true,
+    "play": "com.chhat.store.tracker"
   },
   "cards-dev": {
     "label": "CardTally Dev",
@@ -205,7 +207,8 @@
     "built": "2026-12-25T15:07:40.121Z",
     "src": "store-apps",
     "icon": "cards-dev.svg",
-    "store": true
+    "store": true,
+    "play": "com.chhat.store.cards"
   },
   "moonlink-dev": {
     "label": "Moonlink Dev",
@@ -217,7 +220,8 @@
     "built": "2026-12-26T12:34:41.004Z",
     "src": "store-apps",
     "icon": "moonlink-dev.svg",
-    "store": true
+    "store": true,
+    "play": "com.chhat.store.clock"
   },
   "saythai-dev": {
     "label": "Zero to Thai Dev",
@@ -229,6 +233,7 @@
     "built": "2026-12-26T07:07:33.165Z",
     "src": "store-apps",
     "icon": "saythai-dev.svg",
-    "store": true
+    "store": true,
+    "play": "com.chhat.store.translate"
   }
 }
