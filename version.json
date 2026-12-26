@@ -235,5 +235,31 @@
     "icon": "saythai-dev.svg",
     "play": "com.chhat.store.translate",
     "store": true
+  },
+  "labelcam-dev": {
+    "label": "ShelfSnap Dev",
+    "code": 21,
+    "file": "labelcam-dev.apk",
+    "sha256": "45c0fcf65566c0b348c20f215b8b9557512562ce444d072f1f082a89c860ac36",
+    "size": 20454720,
+    "commit": "f747551",
+    "built": "2026-12-26T20:19:49.068Z",
+    "src": "store-apps",
+    "icon": "labelcam-dev.svg",
+    "play": "com.chhat.store.labelcam",
+    "store": true
+  },
+  "planner-dev": {
+    "label": "OnePane Dev",
+    "code": 31,
+    "file": "planner-dev.apk",
+    "sha256": "6979ab2db47891123baa134b8b13e9cccaed0d5a38851fbb5020263c58bddfd6",
+    "size": 18863455,
+    "commit": "f747551",
+    "built": "2026-12-26T20:19:49.341Z",
+    "src": "store-apps",
+    "icon": "planner-dev.svg",
+    "play": "com.chhat.store.planner",
+    "store": true
   }
 }

@@ -19,10 +19,12 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 428 | 2026-12-26 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 39 | 2026-12-26 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 38 | 2026-12-26 |
+| [OnePane Dev](https://chhat2206.github.io/apps/planner-dev.apk) | 31 | 2026-12-26 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 198 | 2026-12-26 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 64 | 2026-12-26 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
+| [ShelfSnap Dev](https://chhat2206.github.io/apps/labelcam-dev.apk) | 21 | 2026-12-26 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 59 | 2026-12-26 |
 | [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 81 | 2026-12-26 |
