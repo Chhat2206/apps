@@ -21,7 +21,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 148 | 2026-11-27 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 63 | 2026-12-26 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
-| [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 22 | 2026-12-25 |
+| [Tracker](https://chhat2206.github.io/apps/tracker.apk) | 23 | 2026-12-26 |
 | [Vacation Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 23 | 2026-12-23 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 58 | 2026-12-25 |
