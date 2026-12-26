@@ -110,13 +110,13 @@
   },
   "mumma": {
     "label": "Mumma",
-    "code": 37,
+    "code": 38,
     "file": "mumma.apk",
-    "sha256": "86282765c1fa8cdd2eef944725afdb4958e7a9492bff8f2b596c658e7426bf54",
-    "size": 257993,
-    "commit": "8604e32",
-    "built": "2026-12-14T13:41:13.209Z",
-    "src": "841278ad99772984f7f7b44c2f57119e0099f9d4a8d1d068d9683b04c2f3d442"
+    "sha256": "7c39a96963b70a7224066dfdfaa74b2db53f251ffe90f3a7bd359fcb3148bcfc",
+    "size": 258017,
+    "commit": "e3cfc5d",
+    "built": "2026-12-26T12:28:58.483Z",
+    "src": "60c9913f5ba3d35f85dfbd381ffd0158199fba5ac33f4a5d9f88634801c0ccec"
   },
   "weight": {
     "label": "Weight",
