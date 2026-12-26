@@ -11,13 +11,13 @@
   },
   "papa": {
     "label": "Papa's book",
-    "code": 196,
+    "code": 197,
     "file": "papa.apk",
-    "sha256": "8a3cf5580bc20c35a1bc04fba50bd06bcffb57730311466391639f200f03147b",
-    "size": 564597,
-    "commit": "bcdf66d",
-    "built": "2026-11-27T10:34:00.331Z",
-    "src": "df970ced0281438700ad84a5679203490261cbec110b372137fccaf16dd4062a"
+    "sha256": "af029ae250565d42581df11f979483f533c7914bb83c5b3840fb6ff4bde11ea0",
+    "size": 566509,
+    "commit": "c786406",
+    "built": "2026-12-26T07:36:00.915Z",
+    "src": "831aaab5eb96a275245f78f6302cac6ecbf4ab040fccd9d49e0acc5a120c9c19"
   },
   "groceries": {
     "label": "Credit Card",
