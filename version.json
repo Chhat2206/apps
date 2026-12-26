@@ -141,16 +141,16 @@
   },
   "vacation-dev": {
     "label": "Kilopack Dev",
-    "code": 23,
+    "code": 24,
     "file": "vacation-dev.apk",
-    "sha256": "2560c12de9da886256ac07c6ad22156f1f4e42fee573d1a44281347db1bf92c5",
-    "size": 8661293,
-    "commit": "83b4859",
-    "built": "2026-12-23T04:31:03.797Z",
+    "sha256": "d62993edab3edba01ba770b20375298a40ef2e157c56a5eb276afc57f01c80b9",
+    "size": 8709554,
+    "commit": "30923eb",
+    "built": "2026-12-26T18:22:43.253Z",
     "src": "store-apps",
     "icon": "vacation-dev.svg",
-    "store": true,
-    "play": "com.chhat.store.vacation"
+    "play": "com.chhat.store.vacation",
+    "store": true
   },
   "dishmap-dev": {
     "label": "Dishmap Dev",

@@ -14,7 +14,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Habit Widget Beta](https://chhat2206.github.io/apps/daysquare-dev.apk) | 9 | 2026-12-26 |
 | [Habit Widget Dev](https://chhat2206.github.io/apps/tracker.apk) | 25 | 2026-12-26 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
-| [Kilopack Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 23 | 2026-12-23 |
+| [Kilopack Dev](https://chhat2206.github.io/apps/vacation-dev.apk) | 24 | 2026-12-26 |
 | [Learn Thai Dev](https://chhat2206.github.io/apps/saythai-dev.apk) | 14 | 2026-12-26 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 428 | 2026-12-26 |
 | [Moonlink Dev](https://chhat2206.github.io/apps/moonlink-dev.apk) | 39 | 2026-12-26 |
