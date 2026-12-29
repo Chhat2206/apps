@@ -13,7 +13,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 31 | 2026-12-29 |
 | [Habit Widget Dev](https://chhat2206.github.io/apps/tracker.apk) | 40 | 2026-12-29 |
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
-| [Kilopack Dev](https://pages.chhat.net/dev/vacation-dev) | 29 | 2026-12-29 |
+| [Kilopack Dev](https://pages.chhat.net/dev/vacation-dev) | 30 | 2026-12-29 |
 | [Learn Thai](https://chhat2206.github.io/apps/mythai.apk) | 7 | 2026-12-28 |
 | [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 439 | 2026-12-29 |
 | [Moonlink Dev](https://pages.chhat.net/dev/moonlink-dev) | 59 | 2026-12-29 |
