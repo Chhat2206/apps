@@ -15,7 +15,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Hub](https://chhat2206.github.io/apps/hub.apk) | 61 | 2026-12-26 |
 | [Kilopack Dev](https://pages.chhat.net/dev/vacation-dev) | 27 | 2026-12-28 |
 | [Learn Thai](https://chhat2206.github.io/apps/mythai.apk) | 7 | 2026-12-28 |
-| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 438 | 2026-12-29 |
+| [Ledger](https://chhat2206.github.io/apps/stocks.apk) | 439 | 2026-12-29 |
 | [Moonlink Dev](https://pages.chhat.net/dev/moonlink-dev) | 57 | 2026-12-29 |
 | [Mumma](https://chhat2206.github.io/apps/mumma.apk) | 38 | 2026-12-26 |
 | [OnePane Dev](https://pages.chhat.net/dev/planner-dev) | 37 | 2026-12-28 |
