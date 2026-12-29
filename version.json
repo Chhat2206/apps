@@ -178,13 +178,13 @@
   },
   "enough": {
     "label": "Enough",
-    "code": 29,
+    "code": 30,
     "file": "enough.apk",
-    "sha256": "30b9a0d0b4ffe4136f8791f9e9d143575cc60fa267ec65f769ca9f6cfe5c781b",
-    "size": 594062,
-    "commit": "1d705c5",
-    "built": "2026-12-29T05:25:56.904Z",
-    "src": "a1574be4b214480ed99eed98f0ef2b247a563d8b76e0eab36d7c3ffe003bccea"
+    "sha256": "46529be6496debbd0a38a799cccd7f3a93ad016ce89d48a0fa97949223ecae1f",
+    "size": 597290,
+    "commit": "272c3b2",
+    "built": "2026-12-29T07:21:07.984Z",
+    "src": "313649b8102c33efb89a4b5688fa662258516652580eaf8ea127ffe4d9df4f58"
   },
   "cards-dev": {
     "label": "Card Tracker Dev",
