@@ -22,7 +22,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 198 | 2026-12-26 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 149 | 2026-12-28 |
 | [Price Compare Dev](https://pages.chhat.net/dev/labelcam-dev) | 39 | 2026-12-28 |
-| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 64 | 2026-12-26 |
+| [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 65 | 2026-12-29 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 59 | 2026-12-26 |
