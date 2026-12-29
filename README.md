@@ -26,6 +26,6 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
 | [Weight](https://chhat2206.github.io/apps/weight.apk) | 59 | 2026-12-26 |
-| [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 81 | 2026-12-26 |
+| [Work Tracker](https://chhat2206.github.io/apps/musu.apk) | 82 | 2026-12-29 |
 
 Published automatically by CI from a private repo.
