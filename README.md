@@ -7,7 +7,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [Ad Block](https://chhat2206.github.io/apps/adblock.apk) | 74 | 2026-12-12 |
 | [Better Deal](https://chhat2206.github.io/apps/deal.apk) | 84 | 2026-12-21 |
 | [Birthdays](https://chhat2206.github.io/apps/birthdays.apk) | 31 | 2026-12-26 |
-| [Card Tracker Dev](https://pages.chhat.net/dev/cards-dev) | 70 | 2026-12-29 |
+| [Card Tracker Dev](https://pages.chhat.net/dev/cards-dev) | 71 | 2026-12-29 |
 | [Control](https://chhat2206.github.io/apps/control.apk) | 88 | 2026-12-28 |
 | [Dishmap Dev](https://pages.chhat.net/dev/dishmap-dev) | 11 | 2026-12-29 |
 | [Enough](https://chhat2206.github.io/apps/enough.apk) | 31 | 2026-12-29 |
@@ -21,7 +21,7 @@ Builds of my personal Android apps, plus one Windows app. To install one, open h
 | [OnePane Dev](https://pages.chhat.net/dev/planner-dev) | 38 | 2026-12-29 |
 | [Papa's book](https://chhat2206.github.io/apps/papa.apk) | 198 | 2026-12-26 |
 | [Papa's Collection](https://chhat2206.github.io/apps/collection.apk) | 149 | 2026-12-28 |
-| [Price Compare Dev](https://pages.chhat.net/dev/labelcam-dev) | 40 | 2026-12-29 |
+| [Price Compare Dev](https://pages.chhat.net/dev/labelcam-dev) | 41 | 2026-12-29 |
 | [Reddit Snoo](https://chhat2206.github.io/apps/reddit.apk) | 65 | 2026-12-29 |
 | [Restaurants](https://chhat2206.github.io/apps/restaurants.apk) | 23 | 2026-12-26 |
 | [Warranty](https://chhat2206.github.io/apps/warranty.apk) | 42 | 2026-12-26 |
