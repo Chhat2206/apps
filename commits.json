@@ -1,0 +1,139 @@
+{
+ "total": 3871,
+ "week": 546,
+ "since": "2026-08-19",
+ "last": "2026-12-29",
+ "head": "e73ad82",
+ "apps": [
+  {
+   "name": "Stocks",
+   "version": 551,
+   "share": 0.14234048049599587,
+   "last": "2026-12-29"
+  },
+  {
+   "name": "Games",
+   "version": 385,
+   "share": 0.09945750452079566,
+   "last": "2026-12-27"
+  },
+  {
+   "name": "Worktracker",
+   "version": 366,
+   "share": 0.09454921208989925,
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Papa",
+   "version": 205,
+   "share": 0.05295789201756652,
+   "last": "2026-12-26"
+  },
+  {
+   "name": "Control",
+   "version": 165,
+   "share": 0.042624644794626715,
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Papa's Collection",
+   "version": 139,
+   "share": 0.03590803409971584,
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Better Deal",
+   "version": 104,
+   "share": 0.026866442779643503,
+   "last": "2026-12-21"
+  },
+  {
+   "name": "Ad Block",
+   "version": 94,
+   "share": 0.02428313097390855,
+   "last": "2026-12-28"
+  },
+  {
+   "name": "Work Tracker phone",
+   "version": 40,
+   "share": 0.01033324722293981,
+   "last": "2026-12-26"
+  },
+  {
+   "name": "Hub on the phone",
+   "version": 39,
+   "share": 0.010074916042366313,
+   "last": "2026-12-26"
+  },
+  {
+   "name": "Mumma",
+   "version": 34,
+   "share": 0.008783260139498837,
+   "last": "2026-12-26"
+  },
+  {
+   "name": "Birthdays",
+   "version": 15,
+   "share": 0.0038749677086024285,
+   "last": "2026-12-26"
+  }
+ ],
+ "built": "2026-12-29T06:33:08.420Z",
+ "play": {
+  "total": 1178,
+  "week": 703,
+  "since": "2026-11-21",
+  "last": "2026-12-29",
+  "head": "fdda292",
+  "apps": [
+   {
+    "name": "Moonlink",
+    "version": 224,
+    "share": 0.19015280135823429,
+    "last": "2026-12-29"
+   },
+   {
+    "name": "SayThai",
+    "version": 210,
+    "share": 0.17826825127334464,
+    "last": "2026-12-28"
+   },
+   {
+    "name": "CardTally",
+    "version": 194,
+    "share": 0.16468590831918506,
+    "last": "2026-12-29"
+   },
+   {
+    "name": "LabelCam",
+    "version": 149,
+    "share": 0.1264855687606112,
+    "last": "2026-12-29"
+   },
+   {
+    "name": "OnePane",
+    "version": 127,
+    "share": 0.10780984719864177,
+    "last": "2026-12-28"
+   },
+   {
+    "name": "Kilopack",
+    "version": 83,
+    "share": 0.07045840407470289,
+    "last": "2026-12-28"
+   },
+   {
+    "name": "Dishmap",
+    "version": 27,
+    "share": 0.022920203735144314,
+    "last": "2026-12-28"
+   },
+   {
+    "name": "Stocks",
+    "version": 15,
+    "share": 0.012733446519524618,
+    "last": "2026-12-23"
+   }
+  ]
+ }
+}

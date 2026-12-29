@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join a shared sheet</title>
+<!-- The link in a CardTally invite (Google's share email, 2026-12-09: "join just by … click checkmark to join"):
+     join.html#cards/<sheet id>. It hands the id to the app through an intent:// link (cardtally://join/<id>, any
+     CardTally build that is installed), and to Google Play when none is. The id stays in the # part, which the browser
+     never sends to this site. Source: store-apps tools/pages/join.html, copied here by tools/dev-publish.mjs. -->
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #000; color: #F2F4F8; font: 18px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px 22px; text-align: center; }
+  .logo { width: 72px; height: 72px; border-radius: 22px; background: #1C2140; display: grid; place-items: center; margin-bottom: 22px; }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  p { margin: 0 0 28px; color: #A9AFB8; }
+  a.big { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 420px; min-height: 64px; border-radius: 20px; background: #4F5BDA; color: #fff; font-size: 21px; font-weight: 700; text-decoration: none; }
+  a.plain { margin-top: 18px; color: #9DAAFF; font-size: 17px; text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <div class="logo"><svg id="icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9DAAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></div>
+  <h1 id="title">Opening Card Tracker</h1>
+  <p id="lead">Join the shared sheet in the app.</p>
+  <a class="big" id="open" href="#">Open Card Tracker</a>
+  <a class="plain" id="get" href="https://play.google.com/store/apps/details?id=com.chhat.store.cards">Get Card Tracker on Google Play</a>
+<script>
+  /* Each app that sends invites: CardTally (#cards/<id>) and Kilopack (#vacation/<id>, 2026-12-10), each in its own
+     colour with its own Lucide icon (credit-card, luggage). */
+  var APPS = {
+    cards: { name: 'Card Tracker', scheme: 'cardtally', pkg: 'com.chhat.store.cards' },
+    vacation: { name: 'Kilopack', scheme: 'kilopack', pkg: 'com.chhat.store.vacation', tile: '#3A1A0A', ink: '#FDBA74', button: '#C2410C',
+      icon: '<path d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"/><path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"/><path d="M10 20h4"/><circle cx="16" cy="20" r="2"/><circle cx="8" cy="20" r="2"/>' }
+  }
+  var m = /^#([a-z]+)\/([A-Za-z0-9_-]{20,})(?:\/([^\/]*))?$/.exec(location.hash)
+  /* The sheet's title, when the link has it: an extra of its own, so an app that does not know it just leaves it. */
+  var name = ''
+  try { name = decodeURIComponent((m && m[3]) || '').slice(0, 100) } catch (e) {}
+  var app = m && APPS[m[1]]
+  if (!app) {
+    document.getElementById('title').textContent = 'This link is not whole'
+    document.getElementById('lead').textContent = 'Open the email again and tap the whole link.'
+    document.getElementById('open').hidden = true
+  } else {
+    document.getElementById('title').textContent = 'Opening ' + app.name
+    document.getElementById('open').textContent = 'Open ' + app.name
+    document.getElementById('get').textContent = 'Get ' + app.name + ' on Google Play'
+    if (app.icon) { var ic = document.getElementById('icon'); ic.innerHTML = app.icon; ic.setAttribute('stroke', app.ink); document.querySelector('.logo').style.background = app.tile; document.getElementById('open').style.background = app.button; document.getElementById('get').style.color = app.ink }
+    var play = 'https://play.google.com/store/apps/details?id=' + app.pkg
+    var url = 'intent://join/' + m[2] + '#Intent;scheme=' + app.scheme + (name ? ';S.name=' + encodeURIComponent(name) : '') + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
+    /* An Android tablet's browser asks for desktop sites (Samsung's Chrome does by default), so its user agent says
+       Linux, not Android (2026-12-17: the Tab S9+ showed "Open this on your phone"): a touch screen on Linux, or
+       Client Hints saying Android, counts as Android too. */
+    var ua = navigator.userAgent
+    var android = /Android/i.test(ua) || (navigator.userAgentData && navigator.userAgentData.platform === 'Android') ||
+      (/Linux/i.test(ua) && !/CrOS/i.test(ua) && navigator.maxTouchPoints > 1)
+    document.getElementById('open').href = android ? url : play
+    document.getElementById('get').href = play
+    if (android) location.replace(url)
+    else { document.getElementById('title').textContent = 'Open this on your phone'; document.getElementById('lead').textContent = app.name + ' is an Android app.'; document.getElementById('open').hidden = true }
+  }
+</script>
+</body>
+</html>
